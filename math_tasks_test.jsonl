@@ -1,0 +1,1000 @@
+{"id": "0", "question": "-5 *   -6", "answer": "30", "num_terms": 2, "num_digits": 1}
+{"id": "1", "question": "30 * 44 =", "answer": "1320", "num_terms": 2, "num_digits": 2}
+{"id": "2", "question": "621242   - 793732 = ?", "answer": "-172490", "num_terms": 2, "num_digits": 6}
+{"id": "3", "question": "What is 97 + -41 + -19 - -31 + -45 * 84?", "answer": "-3712", "num_terms": 6, "num_digits": 2}
+{"id": "4", "question": "( -71 + 75   ) - -1 - 36 =", "answer": "-31", "num_terms": 4, "num_digits": 2}
+{"id": "5", "question": "  -( -(   -(   -5 -   8 ) * 1 ) ) - -6 - -2 = ?", "answer": "21", "num_terms": 5, "num_digits": 1}
+{"id": "6", "question": "( 69 - 20 * -86 * -84 ) -   -72", "answer": "-144339", "num_terms": 5, "num_digits": 2}
+{"id": "7", "question": "5 - -45", "answer": "50", "num_terms": 2, "num_digits": 2}
+{"id": "8", "question": "What is   -( -( 330191 - -907543   ) +     617155 )?", "answer": "620579", "num_terms": 3, "num_digits": 6}
+{"id": "9", "question": "-8 - -3 * -6 =", "answer": "-26", "num_terms": 3, "num_digits": 1}
+{"id": "10", "question": "What is 89 - 6   * -31?", "answer": "275", "num_terms": 3, "num_digits": 2}
+{"id": "11", "question": "352 + -183   - -( 44 -   392 ) = ?", "answer": "-179", "num_terms": 4, "num_digits": 3}
+{"id": "12", "question": "8266 + 4958 + -(   -( -( -( 5555 - -1898 )   * 7082 ) )   - -1001 ) = ?", "answer": "52794369", "num_terms": 6, "num_digits": 4}
+{"id": "13", "question": "-( -1056 - 5914 + 3249 *   -4591 ) =", "answer": "14923129", "num_terms": 4, "num_digits": 4}
+{"id": "14", "question": "What is -68 - -308?", "answer": "240", "num_terms": 2, "num_digits": 3}
+{"id": "15", "question": "8 + 2   +   -7 * -8 = ?", "answer": "66", "num_terms": 4, "num_digits": 1}
+{"id": "16", "question": "-58 - 49 + -( 84 + -80 )", "answer": "-111", "num_terms": 4, "num_digits": 2}
+{"id": "17", "question": "Solve   -(   -428 - 537 - -311 ) +   ( -273 - -427 ) * 139", "answer": "22060", "num_terms": 6, "num_digits": 3}
+{"id": "18", "question": "Solve -485 + -752 * -605 - -755", "answer": "455230", "num_terms": 4, "num_digits": 3}
+{"id": "19", "question": "What is 706   + -632 - -971 * 94 +   -888 * -401?", "answer": "447436", "num_terms": 6, "num_digits": 3}
+{"id": "20", "question": "Solve 98252 + ( 53441 - 66406 ) - 23211", "answer": "62076", "num_terms": 4, "num_digits": 5}
+{"id": "21", "question": "307 - -6201", "answer": "6508", "num_terms": 2, "num_digits": 4}
+{"id": "22", "question": "  6989 - 6335 *   4485 + -3329   - -561 - -6021 = ?", "answer": "-28402233", "num_terms": 6, "num_digits": 4}
+{"id": "23", "question": "Solve -( -(   172   -     754 )   - -348 ) *   -( -( 15 + 29 ) )", "answer": "-40920", "num_terms": 5, "num_digits": 3}
+{"id": "24", "question": "-187 + 630 =", "answer": "443", "num_terms": 2, "num_digits": 4}
+{"id": "25", "question": "-( ( 302104 - 317532 ) + -352120 - 215455 ) - -810976 - 567581", "answer": "826398", "num_terms": 6, "num_digits": 6}
+{"id": "26", "question": "-( 2 + -32 * -68   )", "answer": "-2178", "num_terms": 3, "num_digits": 2}
+{"id": "27", "question": "  -6 - -7 * -3 * -9 =", "answer": "183", "num_terms": 4, "num_digits": 1}
+{"id": "28", "question": "What is   -29 + 39 -   -71 * -66?", "answer": "-4676", "num_terms": 4, "num_digits": 2}
+{"id": "29", "question": "  (   ( 975 + -875 ) - -778 -   459 - 842 ) =", "answer": "-423", "num_terms": 5, "num_digits": 3}
+{"id": "30", "question": "    4861 - 3632 * 242 -   ( 5541 + -7202 ) = ?", "answer": "-872422", "num_terms": 5, "num_digits": 4}
+{"id": "31", "question": "40 + -683 * -12 +   -282 * -429 * -536 = ?", "answer": "-64835972", "num_terms": 6, "num_digits": 3}
+{"id": "32", "question": "  -628 + ( ( ( -242 - 478 -   810 ) ) ) = ?", "answer": "-2158", "num_terms": 4, "num_digits": 3}
+{"id": "33", "question": "( -22   + 96 ) =", "answer": "74", "num_terms": 2, "num_digits": 2}
+{"id": "34", "question": "-843 * 87 *     856 =", "answer": "-62779896", "num_terms": 3, "num_digits": 3}
+{"id": "35", "question": "98 * 27 - 94 * 95 * 15 * 45", "answer": "-6025104", "num_terms": 6, "num_digits": 2}
+{"id": "36", "question": "-691 + -77 + 661 =", "answer": "-107", "num_terms": 3, "num_digits": 3}
+{"id": "37", "question": "What is ( ( ( -6903 * 2667 ) - 9750 ) + -5365 - 166 )?", "answer": "-18425582", "num_terms": 5, "num_digits": 4}
+{"id": "38", "question": "What is -257 - ( -718 + -841 ) - 40 * 356 - 224?", "answer": "-13162", "num_terms": 6, "num_digits": 3}
+{"id": "39", "question": "-18874 - -3572 * 21027 =", "answer": "75089570", "num_terms": 3, "num_digits": 5}
+{"id": "40", "question": "  24 - 42 + 83 * -27 +   -30 -   12 = ?", "answer": "-2301", "num_terms": 6, "num_digits": 2}
+{"id": "41", "question": "What is -26 -   95   * 15?", "answer": "-1451", "num_terms": 3, "num_digits": 2}
+{"id": "42", "question": "-383 + -511", "answer": "-894", "num_terms": 2, "num_digits": 3}
+{"id": "43", "question": "  7016 - -7292 *   3911 = ?", "answer": "28526028", "num_terms": 3, "num_digits": 4}
+{"id": "44", "question": "16368 -   17213 + 90531 - 61180   - 67634", "answer": "-39128", "num_terms": 5, "num_digits": 5}
+{"id": "45", "question": "( ( 28766 + -67851 + -80587 ) - 87006 ) - 78764 =", "answer": "-285442", "num_terms": 5, "num_digits": 5}
+{"id": "46", "question": "What is 42   * -5 - 57?", "answer": "-267", "num_terms": 3, "num_digits": 2}
+{"id": "47", "question": "-7 + -3 *     4 * -9 - 8 - 0 = ?", "answer": "93", "num_terms": 6, "num_digits": 1}
+{"id": "48", "question": "What is ( 20 + -63 +   -87 ) - ( -16   * -51 )?", "answer": "-946", "num_terms": 5, "num_digits": 2}
+{"id": "49", "question": "( -89447 + -89798 + 87064 ) - 36140 = ?", "answer": "-128321", "num_terms": 4, "num_digits": 5}
+{"id": "50", "question": "80 + -51 +     -61 - 77 + 29 =", "answer": "-80", "num_terms": 5, "num_digits": 2}
+{"id": "51", "question": "( ( 372 *   ( -32 + 396 )   + 976 * -166   ) ) * -22 = ?", "answer": "585376", "num_terms": 6, "num_digits": 3}
+{"id": "52", "question": "What is (   8 * 6 )?", "answer": "48", "num_terms": 2, "num_digits": 1}
+{"id": "53", "question": "481 * -976 - 339 -   -872 * -46 =", "answer": "-509907", "num_terms": 5, "num_digits": 3}
+{"id": "54", "question": "4909 * 7998 - 7614", "answer": "39254568", "num_terms": 3, "num_digits": 4}
+{"id": "55", "question": "What is   6 +   -5 * 4 - 3 - 8 + 2?", "answer": "-23", "num_terms": 6, "num_digits": 1}
+{"id": "56", "question": "86     + -91   * 8 * -38", "answer": "27750", "num_terms": 4, "num_digits": 2}
+{"id": "57", "question": "-40927 - 85488   + -84894", "answer": "-211309", "num_terms": 3, "num_digits": 5}
+{"id": "58", "question": "What is -( -168202 + 626371 )?", "answer": "-458169", "num_terms": 2, "num_digits": 6}
+{"id": "59", "question": "(   35 + 72 ) + 6 +   -82", "answer": "31", "num_terms": 4, "num_digits": 2}
+{"id": "60", "question": "Solve 76 + 68   * 95 + -76 - -2 - 42", "answer": "6420", "num_terms": 6, "num_digits": 2}
+{"id": "61", "question": "  893 + -( -632 - 970 +   541 ) * 903", "answer": "958976", "num_terms": 5, "num_digits": 3}
+{"id": "62", "question": "  -7509 - 695 = ?", "answer": "-8204", "num_terms": 2, "num_digits": 4}
+{"id": "63", "question": "What is 9198     * 2455 +   -321 + -7591 +   -4944   * 2768?", "answer": "8888186", "num_terms": 6, "num_digits": 4}
+{"id": "64", "question": "Solve -826 * 846", "answer": "-698796", "num_terms": 2, "num_digits": 3}
+{"id": "65", "question": "-436036 - -437110 - -867319 =", "answer": "868393", "num_terms": 3, "num_digits": 6}
+{"id": "66", "question": "-71957 + -20135 + 3729 - 62580 - -13612 =", "answer": "-137331", "num_terms": 5, "num_digits": 5}
+{"id": "67", "question": "What is 479 * -73 - -862 - -908 * -953?", "answer": "-899429", "num_terms": 5, "num_digits": 3}
+{"id": "68", "question": "4161 -   -9043 * -3534", "answer": "-31953801", "num_terms": 3, "num_digits": 4}
+{"id": "69", "question": "Solve 1 + 5 + -1 * 6 *       1 * 3", "answer": "-12", "num_terms": 6, "num_digits": 1}
+{"id": "70", "question": "Solve -( 80 + -62 )", "answer": "-18", "num_terms": 2, "num_digits": 2}
+{"id": "71", "question": "  -( -98973   + 37493 -   737163 ) - ( -( -903650 + -965855 ) ) = ?", "answer": "-1070862", "num_terms": 5, "num_digits": 6}
+{"id": "72", "question": "What is   -6881 +   -3006 - -7446?", "answer": "-2441", "num_terms": 3, "num_digits": 4}
+{"id": "73", "question": "-2497   - -6643   +   2045", "answer": "6191", "num_terms": 3, "num_digits": 4}
+{"id": "74", "question": "Solve 79030 + 99945 - -80865 + 53974 + -31269", "answer": "282545", "num_terms": 5, "num_digits": 5}
+{"id": "75", "question": "( -297430 - 98602   ) + 493851", "answer": "97819", "num_terms": 3, "num_digits": 6}
+{"id": "76", "question": "29 * -632 + 954 - 797 - ( 133 - -244   ) =", "answer": "-18548", "num_terms": 6, "num_digits": 3}
+{"id": "77", "question": "-( 347   - 739 * 490 - -579       *   -140 - 992 ) = ?", "answer": "443815", "num_terms": 6, "num_digits": 3}
+{"id": "78", "question": "  -1088 +   -7552 + -5539 * -4907", "answer": "27171233", "num_terms": 4, "num_digits": 4}
+{"id": "79", "question": "    19 +   -84 + -66   + 62 * -78 *   -80 =", "answer": "386749", "num_terms": 6, "num_digits": 2}
+{"id": "80", "question": "Solve 15 +   -91 * 66 - 6", "answer": "-5997", "num_terms": 4, "num_digits": 2}
+{"id": "81", "question": "5882 - 8536 = ?", "answer": "-2654", "num_terms": 2, "num_digits": 4}
+{"id": "82", "question": "-28 +   -( ( -31 * 96 ) + -55 + -39   ) * 89", "answer": "273202", "num_terms": 6, "num_digits": 2}
+{"id": "83", "question": "-(   235118 + -206471 - -732931 ) = ?", "answer": "-761578", "num_terms": 3, "num_digits": 6}
+{"id": "84", "question": "  -( -80 + -11 - -( -32   + -36 ) * -10   - 85 )", "answer": "-504", "num_terms": 6, "num_digits": 2}
+{"id": "85", "question": "Solve   819 - 500", "answer": "319", "num_terms": 2, "num_digits": 3}
+{"id": "86", "question": "What is   -8537 -   4410 - -1368 + 8490?", "answer": "-3089", "num_terms": 4, "num_digits": 4}
+{"id": "87", "question": "Solve 5 * 25", "answer": "125", "num_terms": 2, "num_digits": 2}
+{"id": "88", "question": "( ( 716 - -416 ) ) +   -898", "answer": "234", "num_terms": 3, "num_digits": 3}
+{"id": "89", "question": "What is ( -( -3 - 18 ) ) - 20 -   ( -( -72 -     -83 ) )?", "answer": "12", "num_terms": 5, "num_digits": 2}
+{"id": "90", "question": "( -32 +   395 -   86 - -153   ) + -718 + -161", "answer": "-449", "num_terms": 6, "num_digits": 3}
+{"id": "91", "question": "What is -8501 - -470?", "answer": "-8031", "num_terms": 2, "num_digits": 4}
+{"id": "92", "question": "-614 + 942   -   -532", "answer": "860", "num_terms": 3, "num_digits": 3}
+{"id": "93", "question": "-8358 + -4275   +   1804 =", "answer": "-10829", "num_terms": 3, "num_digits": 4}
+{"id": "94", "question": "What is (   -236 - -766 - ( ( -( -728 * 931 ) ) ) )?", "answer": "-677238", "num_terms": 4, "num_digits": 3}
+{"id": "95", "question": "What is -( 572 * 229 - 467   )   - -800   * -995?", "answer": "-926521", "num_terms": 5, "num_digits": 3}
+{"id": "96", "question": "Solve 1074 + 9295 +   4763", "answer": "15132", "num_terms": 3, "num_digits": 4}
+{"id": "97", "question": "-( ( -72853 - 32150 ) - -( -28278 - -22884 ) ) - -63776 =", "answer": "174173", "num_terms": 5, "num_digits": 5}
+{"id": "98", "question": "-( 6421 * -7032 ) - -( 6848 +   -4782   ) = ?", "answer": "45154538", "num_terms": 4, "num_digits": 4}
+{"id": "99", "question": "65 - -45 + -59 -     70 + -15", "answer": "-34", "num_terms": 5, "num_digits": 2}
+{"id": "100", "question": "Solve -57 - ( 85 * -78 ) +   ( 6 * -63     ) *   60", "answer": "-16107", "num_terms": 6, "num_digits": 2}
+{"id": "101", "question": "-( -725   -   -22 + 864 + -419 *   796 ) = ?", "answer": "333363", "num_terms": 5, "num_digits": 3}
+{"id": "102", "question": "Solve -970 * 3024 +   3541   * 8271 -   -4143 - -1684", "answer": "26360158", "num_terms": 6, "num_digits": 4}
+{"id": "103", "question": "Solve   (     -62 - -77 )", "answer": "15", "num_terms": 2, "num_digits": 2}
+{"id": "104", "question": "-48   * 33 =", "answer": "-1584", "num_terms": 2, "num_digits": 2}
+{"id": "105", "question": "What is -38 * -99     + -77 - 3 - 72 - 4?", "answer": "3606", "num_terms": 6, "num_digits": 2}
+{"id": "106", "question": "7 + 8 + 7 - -( -( -( -( -( 6 + -7 ) ) ) ) ) - -2 =", "answer": "23", "num_terms": 6, "num_digits": 1}
+{"id": "107", "question": "Solve   -36 * -8 + -69 + 58", "answer": "277", "num_terms": 4, "num_digits": 2}
+{"id": "108", "question": "-( 8897 + -8225   ) *   7720 +   6466 = ?", "answer": "-5181374", "num_terms": 4, "num_digits": 4}
+{"id": "109", "question": "48 * -41 + 85   -   -39 * 11 = ?", "answer": "-1454", "num_terms": 5, "num_digits": 2}
+{"id": "110", "question": "-( -665 + -558     - 719 ) * -78 * -467 = ?", "answer": "70739292", "num_terms": 5, "num_digits": 3}
+{"id": "111", "question": "(     -952 +   491 +   524 * 536 + -568 ) = ?", "answer": "279835", "num_terms": 5, "num_digits": 3}
+{"id": "112", "question": "Solve 758500 + -940081 + 919466 - 812446 - -20224", "answer": "-54337", "num_terms": 5, "num_digits": 6}
+{"id": "113", "question": "-8991 -   41471 + -76523 -   -19294 - 8057", "answer": "-115748", "num_terms": 5, "num_digits": 5}
+{"id": "114", "question": "-985 * -234 + -156 * -104 - -488 = ?", "answer": "247202", "num_terms": 5, "num_digits": 3}
+{"id": "115", "question": "789882 + -617464 + -392674 +   295473 = ?", "answer": "75217", "num_terms": 4, "num_digits": 6}
+{"id": "116", "question": "( -44 - 8 - ( -15   + -85 ) ) =", "answer": "48", "num_terms": 4, "num_digits": 2}
+{"id": "117", "question": "( 22 - -17   ) = ?", "answer": "39", "num_terms": 2, "num_digits": 2}
+{"id": "118", "question": "769   * 994 + 297", "answer": "764683", "num_terms": 3, "num_digits": 3}
+{"id": "119", "question": "Solve -10 - 88 - -29 * 42 + -82", "answer": "1038", "num_terms": 5, "num_digits": 2}
+{"id": "120", "question": "Solve 25 + -91", "answer": "-66", "num_terms": 2, "num_digits": 2}
+{"id": "121", "question": "8 - -3 =", "answer": "11", "num_terms": 2, "num_digits": 1}
+{"id": "122", "question": "99712   + -330344", "answer": "-230632", "num_terms": 2, "num_digits": 6}
+{"id": "123", "question": "(   2922 +     -5668 - -7295 - 8725 * 7962   ) = ?", "answer": "-69463901", "num_terms": 5, "num_digits": 4}
+{"id": "124", "question": "-( -( -33033 + -25547   ) ) + ( ( 73042 -   -71716 + -23324 ) ) = ?", "answer": "62854", "num_terms": 5, "num_digits": 5}
+{"id": "125", "question": "27 - 663 + 282 - 824 =", "answer": "-1178", "num_terms": 4, "num_digits": 3}
+{"id": "126", "question": "-( -124788 + -105638 ) =", "answer": "230426", "num_terms": 2, "num_digits": 6}
+{"id": "127", "question": "What is   -3667 + -8943 - -9508 - 3535 +   -3296?", "answer": "-9933", "num_terms": 5, "num_digits": 4}
+{"id": "128", "question": "What is 7061 + -8610   + 6997 * -8713?", "answer": "-60966410", "num_terms": 4, "num_digits": 4}
+{"id": "129", "question": "-1805   - -5951 + 4726 =", "answer": "8872", "num_terms": 3, "num_digits": 4}
+{"id": "130", "question": "59380 - 72877 - 18945 -   57314     + -35849 = ?", "answer": "-125605", "num_terms": 5, "num_digits": 5}
+{"id": "131", "question": "( -76 - -2   + 95 - -25 ) - -68 * -15 = ?", "answer": "-974", "num_terms": 6, "num_digits": 2}
+{"id": "132", "question": "What is 9 * -9?", "answer": "-81", "num_terms": 2, "num_digits": 1}
+{"id": "133", "question": "-93 + -6322 - -8774 + 4542 = ?", "answer": "6901", "num_terms": 4, "num_digits": 4}
+{"id": "134", "question": "33   * -47 * 18   - -98", "answer": "-27820", "num_terms": 4, "num_digits": 2}
+{"id": "135", "question": "Solve ( 91 - 583 - -441 + -439 + 963     *   -576   )", "answer": "-555178", "num_terms": 6, "num_digits": 3}
+{"id": "136", "question": "Solve 5576 +     1517 - 5114 + -750", "answer": "1229", "num_terms": 4, "num_digits": 4}
+{"id": "137", "question": "What is -2014 * -4789 - 2577 + 1165 + 9365?", "answer": "9652999", "num_terms": 5, "num_digits": 4}
+{"id": "138", "question": "Solve -74400 - -53817", "answer": "-20583", "num_terms": 2, "num_digits": 5}
+{"id": "139", "question": "( -( 551 + -72 ) *     184 -   -599 ) +   -386 = ?", "answer": "-87923", "num_terms": 5, "num_digits": 3}
+{"id": "140", "question": "Solve -518 - 281", "answer": "-799", "num_terms": 2, "num_digits": 3}
+{"id": "141", "question": "What is -4122 + 164804     -   761530?", "answer": "-600848", "num_terms": 3, "num_digits": 6}
+{"id": "142", "question": "4 - ( ( 4 * -9 ) ) = ?", "answer": "40", "num_terms": 3, "num_digits": 1}
+{"id": "143", "question": "-34 + 90 + 55 + 69 = ?", "answer": "180", "num_terms": 4, "num_digits": 2}
+{"id": "144", "question": "Solve 27 - -39", "answer": "66", "num_terms": 2, "num_digits": 2}
+{"id": "145", "question": "Solve ( -29984 + -33063 )", "answer": "-63047", "num_terms": 2, "num_digits": 5}
+{"id": "146", "question": "-( -( -96864     - 37695 ) ) + -7852", "answer": "-142411", "num_terms": 3, "num_digits": 5}
+{"id": "147", "question": "( -( 637313   + -418486 ) ) =", "answer": "-218827", "num_terms": 2, "num_digits": 6}
+{"id": "148", "question": "( -6518 -   -1513 ) + -7610 + -(   6309 + -8760 *   -1269 ) = ?", "answer": "-11135364", "num_terms": 6, "num_digits": 4}
+{"id": "149", "question": "(   -8597 -   -6127 + 7142 -   8985 )", "answer": "-4313", "num_terms": 4, "num_digits": 4}
+{"id": "150", "question": "  62   *   -59 = ?", "answer": "-3658", "num_terms": 2, "num_digits": 2}
+{"id": "151", "question": "What is -8587   +   1934 - 4244 - -( -8281 *   -4236 )?", "answer": "35067419", "num_terms": 5, "num_digits": 4}
+{"id": "152", "question": "-7590 - 4283   + -2916 = ?", "answer": "-14789", "num_terms": 3, "num_digits": 4}
+{"id": "153", "question": "-934 * -425 + 745 =", "answer": "397695", "num_terms": 3, "num_digits": 3}
+{"id": "154", "question": "What is -( 6 * ( ( ( -43   * -61   * -98   - -89 ) ) )   ) - 9?", "answer": "1541781", "num_terms": 6, "num_digits": 2}
+{"id": "155", "question": "Solve 298 + 763 * -855", "answer": "-652067", "num_terms": 3, "num_digits": 3}
+{"id": "156", "question": "-( -614 - -835 - 960   + -776 + -696   - -691 ) = ?", "answer": "1520", "num_terms": 6, "num_digits": 3}
+{"id": "157", "question": "-( -( 48702 + -19654 ) + -40550 ) -   -( -61113 - 19519 )", "answer": "-11034", "num_terms": 5, "num_digits": 5}
+{"id": "158", "question": "What is 106   + 93   - 886 + 907?", "answer": "220", "num_terms": 4, "num_digits": 3}
+{"id": "159", "question": "What is -218116 +   -403044 - -353898?", "answer": "-267262", "num_terms": 3, "num_digits": 6}
+{"id": "160", "question": "What is   ( -63 + 35 - -83 * -77 )?", "answer": "-6419", "num_terms": 4, "num_digits": 2}
+{"id": "161", "question": "What is     516 - -540?", "answer": "1056", "num_terms": 2, "num_digits": 3}
+{"id": "162", "question": "-(   ( -2167   * -31963 ) ) = ?", "answer": "-69263821", "num_terms": 2, "num_digits": 5}
+{"id": "163", "question": "  -( 570 * 567 ) = ?", "answer": "-323190", "num_terms": 2, "num_digits": 3}
+{"id": "164", "question": "Solve 216446 - 726617 + -972951 + -217732", "answer": "-1700854", "num_terms": 4, "num_digits": 6}
+{"id": "165", "question": "-(   -124761       - -755544   + 5623     - (     -(   -361030 + 561247 ) ) ) + -730066", "answer": "-1566689", "num_terms": 6, "num_digits": 6}
+{"id": "166", "question": "938256 + -231471", "answer": "706785", "num_terms": 2, "num_digits": 6}
+{"id": "167", "question": "54 + -165 + -746", "answer": "-857", "num_terms": 3, "num_digits": 3}
+{"id": "168", "question": "-419 - 230 =", "answer": "-649", "num_terms": 2, "num_digits": 3}
+{"id": "169", "question": "What is 4   + 3   - 5 + -8 + 8 * -4?", "answer": "-38", "num_terms": 6, "num_digits": 1}
+{"id": "170", "question": "-( -9077 * -8521 + 2007   - 1183   - 4030 ) - 3499 = ?", "answer": "-77345410", "num_terms": 6, "num_digits": 4}
+{"id": "171", "question": "What is -( ( 695184 - 448847 ) )?", "answer": "-246337", "num_terms": 2, "num_digits": 6}
+{"id": "172", "question": "Solve -( -1311 + -257 * 3174 )", "answer": "817029", "num_terms": 3, "num_digits": 4}
+{"id": "173", "question": "What is 47 *   34 * 28?", "answer": "44744", "num_terms": 3, "num_digits": 2}
+{"id": "174", "question": "-5272 + -2984 - 3382 = ?", "answer": "-11638", "num_terms": 3, "num_digits": 4}
+{"id": "175", "question": "( 726371 - -(     -( 728894 +   61861 ) )   + -117370 ) =", "answer": "-181754", "num_terms": 4, "num_digits": 6}
+{"id": "176", "question": "( ( -(   -130737 -   -618550 ) - -( -956516   + 901792 ) ) ) +   470652 + -895597 = ?", "answer": "-967482", "num_terms": 6, "num_digits": 6}
+{"id": "177", "question": "What is 3387 + -490 -     4778?", "answer": "-1881", "num_terms": 3, "num_digits": 4}
+{"id": "178", "question": "Solve -( 168114 + -890711 ) -   -12383", "answer": "734980", "num_terms": 3, "num_digits": 6}
+{"id": "179", "question": "( 189 + 10 - 798 - -816 ) - -709 = ?", "answer": "926", "num_terms": 5, "num_digits": 3}
+{"id": "180", "question": "( ( -695 +   -529   + -926 - -467 ) ) + 834 - -916", "answer": "67", "num_terms": 6, "num_digits": 3}
+{"id": "181", "question": "What is   -8 * -7 *   3?", "answer": "168", "num_terms": 3, "num_digits": 1}
+{"id": "182", "question": "What is 6 -   508 - ( 705   - 3 - -24 )?", "answer": "-1228", "num_terms": 5, "num_digits": 3}
+{"id": "183", "question": "What is -743 + -609 +   426   +   -571 - 331?", "answer": "-1828", "num_terms": 5, "num_digits": 3}
+{"id": "184", "question": "( -9 + 4 - 6 * 9 ) * -8", "answer": "472", "num_terms": 5, "num_digits": 1}
+{"id": "185", "question": "What is ( -85159 + -661659 - 522971 + -278899 )?", "answer": "-1548688", "num_terms": 4, "num_digits": 6}
+{"id": "186", "question": "What is -( 304098 + ( -581651 + 270348 ) ) - 664054   - -363195?", "answer": "-293654", "num_terms": 5, "num_digits": 6}
+{"id": "187", "question": "Solve -9 * 7 +   -7 - 1", "answer": "-71", "num_terms": 4, "num_digits": 1}
+{"id": "188", "question": "What is -(   -779323   - 725627 ) - 492419 - 737360 - -828144 + -869570?", "answer": "233745", "num_terms": 6, "num_digits": 6}
+{"id": "189", "question": "83   - -66 * 32 = ?", "answer": "2195", "num_terms": 3, "num_digits": 2}
+{"id": "190", "question": "  -3115 * -24085 = ?", "answer": "75024775", "num_terms": 2, "num_digits": 5}
+{"id": "191", "question": "Solve   -5318     + 0 - -2935 + 6017", "answer": "3634", "num_terms": 4, "num_digits": 4}
+{"id": "192", "question": "-( 87 - -77   * 71 )", "answer": "-5554", "num_terms": 3, "num_digits": 2}
+{"id": "193", "question": "-( 37   * -88   - -94 ) =", "answer": "3162", "num_terms": 3, "num_digits": 2}
+{"id": "194", "question": "Solve     4 * -4 +   -8 - 3", "answer": "-27", "num_terms": 4, "num_digits": 1}
+{"id": "195", "question": "Solve -1175 +   3340 + 5866 + 3353   * -9389 - -1928", "answer": "-31471358", "num_terms": 6, "num_digits": 4}
+{"id": "196", "question": "5 * ( 6 - ( ( 8 * -7 ) ) ) - 3 = ?", "answer": "307", "num_terms": 5, "num_digits": 1}
+{"id": "197", "question": "  ( ( -97 * -55 ) -   -( 38   + 73 ) ) =", "answer": "5446", "num_terms": 4, "num_digits": 2}
+{"id": "198", "question": "Solve ( ( -( -98129 + -70916 ) )       )", "answer": "169045", "num_terms": 2, "num_digits": 5}
+{"id": "199", "question": "What is 393 * 60 + 811 * -540 + -430?", "answer": "-414790", "num_terms": 5, "num_digits": 3}
+{"id": "200", "question": "Solve -57   - -83", "answer": "26", "num_terms": 2, "num_digits": 2}
+{"id": "201", "question": "What is   -511   - 705 + ( 589 *   565   )?", "answer": "331569", "num_terms": 4, "num_digits": 3}
+{"id": "202", "question": "Solve 8 + 3", "answer": "11", "num_terms": 2, "num_digits": 1}
+{"id": "203", "question": "4 * -6   - -9 - 7 -       -6 + -7 = ?", "answer": "-23", "num_terms": 6, "num_digits": 1}
+{"id": "204", "question": "( -72514 - 30006 + 67449     ) +   63557 + -37342 - 92568 =", "answer": "-101424", "num_terms": 6, "num_digits": 5}
+{"id": "205", "question": "-551 - -304   *   -634", "answer": "-193287", "num_terms": 3, "num_digits": 3}
+{"id": "206", "question": "    -5 - 70 + 35 * 83 =", "answer": "2830", "num_terms": 4, "num_digits": 2}
+{"id": "207", "question": "40370 - -14100 =", "answer": "54470", "num_terms": 2, "num_digits": 5}
+{"id": "208", "question": "  9 - 47 + -4 - 41 + 93 = ?", "answer": "10", "num_terms": 5, "num_digits": 2}
+{"id": "209", "question": "-4115 - -1296 *       1767 + 6442 = ?", "answer": "2292359", "num_terms": 4, "num_digits": 4}
+{"id": "210", "question": "What is -( -23 - -11 ) - -( 21 *   2 )?", "answer": "54", "num_terms": 4, "num_digits": 2}
+{"id": "211", "question": "Solve ( 8924 + -9682 ) - 1136", "answer": "-1894", "num_terms": 3, "num_digits": 4}
+{"id": "212", "question": "-15 * -2 =", "answer": "30", "num_terms": 2, "num_digits": 2}
+{"id": "213", "question": "What is ( -6 * 8 +   6 ) + -3   + 0?", "answer": "-45", "num_terms": 5, "num_digits": 1}
+{"id": "214", "question": "What is -20 - 48 - 51?", "answer": "-119", "num_terms": 3, "num_digits": 2}
+{"id": "215", "question": "7232     - 5080 = ?", "answer": "2152", "num_terms": 2, "num_digits": 4}
+{"id": "216", "question": "Solve -4115 * 4159 - (   2896 * -2145 )", "answer": "-10902365", "num_terms": 4, "num_digits": 4}
+{"id": "217", "question": "What is 548 + -160?", "answer": "388", "num_terms": 2, "num_digits": 3}
+{"id": "218", "question": "9602 + -8405 = ?", "answer": "1197", "num_terms": 2, "num_digits": 4}
+{"id": "219", "question": "-95 - -96 - 75 =", "answer": "-74", "num_terms": 3, "num_digits": 2}
+{"id": "220", "question": "-( ( 8 - -6 )   ) + -6", "answer": "-20", "num_terms": 3, "num_digits": 1}
+{"id": "221", "question": "What is ( 7570 * -1744 ) + 2733?", "answer": "-13199347", "num_terms": 3, "num_digits": 4}
+{"id": "222", "question": "247 * -216", "answer": "-53352", "num_terms": 2, "num_digits": 3}
+{"id": "223", "question": "95 + 34 - 66 - -41 =", "answer": "104", "num_terms": 4, "num_digits": 2}
+{"id": "224", "question": "4496 * -9801 + 6111 + -3693 + -5362 + -6993 = ?", "answer": "-44075233", "num_terms": 6, "num_digits": 4}
+{"id": "225", "question": "Solve ( -5737 - -983 +   23395 - 10808 )", "answer": "7833", "num_terms": 4, "num_digits": 5}
+{"id": "226", "question": "Solve   ( -27 - 44 * 24 + -14 + -49 )   + -98", "answer": "-1244", "num_terms": 6, "num_digits": 2}
+{"id": "227", "question": "What is -( (   -( ( -7 *     79 ) ) )   ) * -33?", "answer": "18249", "num_terms": 3, "num_digits": 2}
+{"id": "228", "question": "0 +   3 + -1 +   1 + 9 + 6 = ?", "answer": "18", "num_terms": 6, "num_digits": 1}
+{"id": "229", "question": "    ( -( 1837 * -8124 - 822 ) )   + 4973 * -5449", "answer": "-12173267", "num_terms": 5, "num_digits": 4}
+{"id": "230", "question": "What is -( 363 + -814 )       * -( 319   - 865 ) *     340?", "answer": "83723640", "num_terms": 5, "num_digits": 3}
+{"id": "231", "question": "Solve -( 65   * -781 - 103   ) - 932 - 715", "answer": "49221", "num_terms": 5, "num_digits": 3}
+{"id": "232", "question": "77708 - -8693 = ?", "answer": "86401", "num_terms": 2, "num_digits": 5}
+{"id": "233", "question": "  -210305 - 941933", "answer": "-1152238", "num_terms": 2, "num_digits": 6}
+{"id": "234", "question": "9161 * -5933", "answer": "-54352213", "num_terms": 2, "num_digits": 4}
+{"id": "235", "question": "Solve   45417 - -17609 +   -89738", "answer": "-26712", "num_terms": 3, "num_digits": 5}
+{"id": "236", "question": "936 * -999 + 937 * 853 = ?", "answer": "-135803", "num_terms": 4, "num_digits": 3}
+{"id": "237", "question": "-( -119853 + 652103 ) - -945663", "answer": "413413", "num_terms": 3, "num_digits": 6}
+{"id": "238", "question": "Solve 635 +   -439 + -799 -   -224", "answer": "-379", "num_terms": 4, "num_digits": 3}
+{"id": "239", "question": "Solve -(   10   *   84 + -21   * -21 )   - -76", "answer": "-1205", "num_terms": 5, "num_digits": 2}
+{"id": "240", "question": "Solve -3768 * 3926", "answer": "-14793168", "num_terms": 2, "num_digits": 4}
+{"id": "241", "question": "-4 * 7 + -4 + 2 + 7 - 4", "answer": "-27", "num_terms": 6, "num_digits": 1}
+{"id": "242", "question": "What is   -(   5174 *   -8115 ) - 5085 - -9831 - -3899 -   -9709?", "answer": "42005364", "num_terms": 6, "num_digits": 4}
+{"id": "243", "question": "What is ( -71 + -89 ) + 8?", "answer": "-152", "num_terms": 3, "num_digits": 2}
+{"id": "244", "question": "What is   ( ( ( -5664 - -1026 + 3970   )     ) )?", "answer": "-668", "num_terms": 3, "num_digits": 4}
+{"id": "245", "question": "What is -627 + -893 * -565?", "answer": "503918", "num_terms": 3, "num_digits": 3}
+{"id": "246", "question": "What is 371 + 399 * 578 + -261?", "answer": "230732", "num_terms": 4, "num_digits": 3}
+{"id": "247", "question": "( -607 -   128 *     -( ( 866 - -11 ) ) ) =", "answer": "111649", "num_terms": 4, "num_digits": 3}
+{"id": "248", "question": "What is -( 91 * -2 * -34 ) * 14?", "answer": "-86632", "num_terms": 4, "num_digits": 2}
+{"id": "249", "question": "5054 + -3811 = ?", "answer": "1243", "num_terms": 2, "num_digits": 4}
+{"id": "250", "question": "What is 813     + 408?", "answer": "1221", "num_terms": 2, "num_digits": 3}
+{"id": "251", "question": "524136     + -207538 =", "answer": "316598", "num_terms": 2, "num_digits": 6}
+{"id": "252", "question": "-9 + -6 * -7 = ?", "answer": "33", "num_terms": 3, "num_digits": 1}
+{"id": "253", "question": "78 -   61 * -94 + 40 - 31", "answer": "5821", "num_terms": 5, "num_digits": 2}
+{"id": "254", "question": "-42 + 58 - -69 - -78 + -54 = ?", "answer": "109", "num_terms": 5, "num_digits": 2}
+{"id": "255", "question": "  -( ( -46711 + 46375     ) - -71123   + -63470 - 20689   ) =", "answer": "13372", "num_terms": 5, "num_digits": 5}
+{"id": "256", "question": "-37 +   -96 =", "answer": "-133", "num_terms": 2, "num_digits": 2}
+{"id": "257", "question": "94 - 42", "answer": "52", "num_terms": 2, "num_digits": 2}
+{"id": "258", "question": "What is 2702 +   -( 8577   * -6808 ) + 144 * 6349 + 280?", "answer": "59309454", "num_terms": 6, "num_digits": 4}
+{"id": "259", "question": "Solve 756 * 879", "answer": "664524", "num_terms": 2, "num_digits": 3}
+{"id": "260", "question": "Solve (   -( -4092 * -6449   ) ) -   -3463", "answer": "-26385845", "num_terms": 3, "num_digits": 4}
+{"id": "261", "question": "What is -5236 -   24102?", "answer": "-29338", "num_terms": 2, "num_digits": 5}
+{"id": "262", "question": "Solve -858 - -170 + ( -( -889 + 833 ) )", "answer": "-632", "num_terms": 4, "num_digits": 3}
+{"id": "263", "question": "7776 - 7144 - -6284 + 5035 - -4203", "answer": "16154", "num_terms": 5, "num_digits": 4}
+{"id": "264", "question": "-9 * -6", "answer": "54", "num_terms": 2, "num_digits": 1}
+{"id": "265", "question": "What is -( 19179 * -102 + -48735 - -67378 - 8249 )?", "answer": "1945864", "num_terms": 5, "num_digits": 5}
+{"id": "266", "question": "  -( 334363 - 526964 + -154598 -       84809 ) + 489031 + 57504", "answer": "978543", "num_terms": 6, "num_digits": 6}
+{"id": "267", "question": "Solve ( -2733 - 7545 + -1464   )", "answer": "-11742", "num_terms": 3, "num_digits": 4}
+{"id": "268", "question": "What is 3558 + -7499?", "answer": "-3941", "num_terms": 2, "num_digits": 4}
+{"id": "269", "question": "-54 * 46 * -69 =", "answer": "171396", "num_terms": 3, "num_digits": 2}
+{"id": "270", "question": "Solve -44 * -19 + -97 - 84", "answer": "655", "num_terms": 4, "num_digits": 2}
+{"id": "271", "question": "-7 * 4 * 4 = ?", "answer": "-112", "num_terms": 3, "num_digits": 1}
+{"id": "272", "question": "2253 * -9040 + -9659 + 580 * -2583", "answer": "-21874919", "num_terms": 5, "num_digits": 4}
+{"id": "273", "question": "543 * -( 184 -   -425 ) =", "answer": "-330687", "num_terms": 3, "num_digits": 3}
+{"id": "274", "question": "-9 * -3 = ?", "answer": "27", "num_terms": 2, "num_digits": 1}
+{"id": "275", "question": "What is ( -( -65905 + 1077 )   - 4912 )?", "answer": "59916", "num_terms": 3, "num_digits": 5}
+{"id": "276", "question": "What is -24 * -757 * -827?", "answer": "-15024936", "num_terms": 3, "num_digits": 3}
+{"id": "277", "question": "-9 * -(   -5 + 0 * 5 ) -   8", "answer": "-53", "num_terms": 5, "num_digits": 1}
+{"id": "278", "question": "-5358 - 8927 * 4114 = ?", "answer": "-36731036", "num_terms": 3, "num_digits": 4}
+{"id": "279", "question": "Solve 1431 - 2814 * 3674 - 136 + -8653 * -5970", "answer": "41321069", "num_terms": 6, "num_digits": 4}
+{"id": "280", "question": "( 5506 - 2657 - -6784 ) =", "answer": "9633", "num_terms": 3, "num_digits": 4}
+{"id": "281", "question": "What is -147 * -383 - -391?", "answer": "56692", "num_terms": 3, "num_digits": 3}
+{"id": "282", "question": "What is         57 * 13 * 58?", "answer": "42978", "num_terms": 3, "num_digits": 2}
+{"id": "283", "question": "Solve 965 *   -436 -   -209 * -49", "answer": "-430981", "num_terms": 4, "num_digits": 3}
+{"id": "284", "question": "Solve ( -9 + 2   * 7 )   + -( -4 * 2 )", "answer": "13", "num_terms": 5, "num_digits": 1}
+{"id": "285", "question": "What is -( -( -907 + -525   )   ) + 23 *   -525   *   630 + 843?", "answer": "-7607839", "num_terms": 6, "num_digits": 3}
+{"id": "286", "question": "  ( -82395   - 63964 ) - 49200 = ?", "answer": "-195559", "num_terms": 3, "num_digits": 5}
+{"id": "287", "question": "41 * 94", "answer": "3854", "num_terms": 2, "num_digits": 2}
+{"id": "288", "question": "-( -( -(   -66061 - 89617   + -72720     ) ) + -( -40295 +     -85488 ) + 40034   ) =", "answer": "62581", "num_terms": 6, "num_digits": 5}
+{"id": "289", "question": "Solve -68 * -80 + -35 * -47", "answer": "7085", "num_terms": 4, "num_digits": 2}
+{"id": "290", "question": "Solve   6 + 3 - -7 + -1   * 6", "answer": "10", "num_terms": 5, "num_digits": 1}
+{"id": "291", "question": "-739310 - -( -69265   - -77443 + -922397   ) = ?", "answer": "-1653529", "num_terms": 4, "num_digits": 6}
+{"id": "292", "question": "-4282 + -8375 + -8738 +   9002 = ?", "answer": "-12393", "num_terms": 4, "num_digits": 4}
+{"id": "293", "question": "What is 0 + 9   + -3 - -( -( ( 3 * -7 ) + 8   ) )?", "answer": "19", "num_terms": 6, "num_digits": 1}
+{"id": "294", "question": "What is   ( -(   ( 8 + 9 ) ) * -1 ) -   1?", "answer": "16", "num_terms": 4, "num_digits": 1}
+{"id": "295", "question": "-846877   + 896372 = ?", "answer": "49495", "num_terms": 2, "num_digits": 6}
+{"id": "296", "question": "What is -( -848 * 946 )?", "answer": "802208", "num_terms": 2, "num_digits": 3}
+{"id": "297", "question": "What is -87 * 33?", "answer": "-2871", "num_terms": 2, "num_digits": 2}
+{"id": "298", "question": "Solve 525 + -330", "answer": "195", "num_terms": 2, "num_digits": 3}
+{"id": "299", "question": "What is   -443654   - 16086 + -407345?", "answer": "-867085", "num_terms": 3, "num_digits": 6}
+{"id": "300", "question": "-8504 - 4669 -   8760 +   -6385 = ?", "answer": "-28318", "num_terms": 4, "num_digits": 4}
+{"id": "301", "question": "-3 - 8 + -4     *   3 * -2 - -4 =", "answer": "17", "num_terms": 6, "num_digits": 1}
+{"id": "302", "question": "666 - -731", "answer": "1397", "num_terms": 2, "num_digits": 3}
+{"id": "303", "question": "523 + -381 - -60 +   -458 * -120 +   -544", "answer": "54618", "num_terms": 6, "num_digits": 3}
+{"id": "304", "question": "What is 45 + 65 -   -14 + 62 + 44?", "answer": "230", "num_terms": 5, "num_digits": 2}
+{"id": "305", "question": "Solve 92 * 8 - -97 - -69 - -24", "answer": "926", "num_terms": 5, "num_digits": 2}
+{"id": "306", "question": "757 *   747 = ?", "answer": "565479", "num_terms": 2, "num_digits": 3}
+{"id": "307", "question": "What is -(   -264560 +   -283922 -   187385   )?", "answer": "735867", "num_terms": 3, "num_digits": 6}
+{"id": "308", "question": "Solve -50652 - -47774 + -32011", "answer": "-34889", "num_terms": 3, "num_digits": 5}
+{"id": "309", "question": "What is ( 320099   - -667076 - 358706 + -607598 - -658697 )?", "answer": "679568", "num_terms": 5, "num_digits": 6}
+{"id": "310", "question": "-57 - -99 * -62 + -22 = ?", "answer": "-6217", "num_terms": 4, "num_digits": 2}
+{"id": "311", "question": "What is 1296 + 8017?", "answer": "9313", "num_terms": 2, "num_digits": 4}
+{"id": "312", "question": "What is 33 + 20   + (   ( 30 - 76 ) ) -   25?", "answer": "-18", "num_terms": 5, "num_digits": 2}
+{"id": "313", "question": "  -9772 -   9339 - -3524 * 4910   - -8409 - -768 = ?", "answer": "17292906", "num_terms": 6, "num_digits": 4}
+{"id": "314", "question": "755009 - 664394 + -( 455963 + 202373 ) = ?", "answer": "-567721", "num_terms": 4, "num_digits": 6}
+{"id": "315", "question": "What is   4 * -5 - -1 - 1?", "answer": "-20", "num_terms": 4, "num_digits": 1}
+{"id": "316", "question": "905 * -974 - -302 -   -290 -   -689 - -568 = ?", "answer": "-879621", "num_terms": 6, "num_digits": 3}
+{"id": "317", "question": "-( (   -143 * -345 )   ) - 361 *   ( ( -49   - 692   - 893 ) ) = ?", "answer": "540539", "num_terms": 6, "num_digits": 3}
+{"id": "318", "question": "Solve -( -39989 -       -632555 )", "answer": "-592566", "num_terms": 2, "num_digits": 6}
+{"id": "319", "question": "-( 55 - -37 ) - (   75 * -(   7 - 84 ) )", "answer": "-5867", "num_terms": 5, "num_digits": 2}
+{"id": "320", "question": "( -249 - -502 - -569 ) = ?", "answer": "822", "num_terms": 3, "num_digits": 3}
+{"id": "321", "question": "86930 -   76496 - -59514", "answer": "69948", "num_terms": 3, "num_digits": 5}
+{"id": "322", "question": "Solve 870 * 857   +   519", "answer": "746109", "num_terms": 3, "num_digits": 3}
+{"id": "323", "question": "What is 5 * -1 * -4 * -2   + 5 + -8?", "answer": "-43", "num_terms": 6, "num_digits": 1}
+{"id": "324", "question": "-( -16 * 68 )   * 86 = ?", "answer": "93568", "num_terms": 3, "num_digits": 2}
+{"id": "325", "question": "What is -( 562 - 984 - ( ( -572   * -396 ) ) ) - -340?", "answer": "227274", "num_terms": 5, "num_digits": 3}
+{"id": "326", "question": "Solve -( -74 + -5 - -27 ) + 92 + -16", "answer": "128", "num_terms": 5, "num_digits": 2}
+{"id": "327", "question": "7 - -9 * 4 + 7 - 8", "answer": "42", "num_terms": 5, "num_digits": 1}
+{"id": "328", "question": "Solve ( 4122 - -5012 * 828 + -4046   * 8849 ) - 7293", "answer": "-31656289", "num_terms": 6, "num_digits": 4}
+{"id": "329", "question": "-(   5 - 3 + 3 * -7 ) +   -4", "answer": "15", "num_terms": 5, "num_digits": 1}
+{"id": "330", "question": "(   -(   -( -7232 * 5446 ) + 593 ) + -1840 ) + -5807", "answer": "-39393712", "num_terms": 5, "num_digits": 4}
+{"id": "331", "question": "3 * 2   - -9", "answer": "15", "num_terms": 3, "num_digits": 1}
+{"id": "332", "question": "  ( -9510 - -7826 + 5588 - -( 9768   * 205     ) )   - -1583 = ?", "answer": "2007927", "num_terms": 6, "num_digits": 4}
+{"id": "333", "question": "Solve -2 * -5 * 4", "answer": "40", "num_terms": 3, "num_digits": 1}
+{"id": "334", "question": "Solve -169   + -7546 - 8212 * 211 + -8059", "answer": "-1748506", "num_terms": 5, "num_digits": 4}
+{"id": "335", "question": "What is -29 + 3     +   -47?", "answer": "-73", "num_terms": 3, "num_digits": 2}
+{"id": "336", "question": "-93 *   -74 = ?", "answer": "6882", "num_terms": 2, "num_digits": 2}
+{"id": "337", "question": "-478436 - -64655 + -319448 - 611895 =", "answer": "-1345124", "num_terms": 4, "num_digits": 6}
+{"id": "338", "question": "Solve -15108 + ( ( 82211 + -35682 ) + ( -22197 + 60490 ) ) - 8666", "answer": "61048", "num_terms": 6, "num_digits": 5}
+{"id": "339", "question": "-2 * 9 + 7 * 8 =", "answer": "38", "num_terms": 4, "num_digits": 1}
+{"id": "340", "question": "What is ( -106   +   953 + -954 * -81 * 835 )?", "answer": "64524637", "num_terms": 5, "num_digits": 3}
+{"id": "341", "question": "What is 989 * 459 - 587 + -152     * -669 * -601?", "answer": "-60661124", "num_terms": 6, "num_digits": 3}
+{"id": "342", "question": "  -280057 + -798960 -   -255181   + 483238   - 47909", "answer": "-388507", "num_terms": 5, "num_digits": 6}
+{"id": "343", "question": "1 - 0 + 9 =", "answer": "10", "num_terms": 3, "num_digits": 1}
+{"id": "344", "question": "What is 75 +   54 -   47 + -(   30 + -92 ) * 38?", "answer": "2438", "num_terms": 6, "num_digits": 2}
+{"id": "345", "question": "Solve   -2 - -5 + 6 + 3   + 2", "answer": "14", "num_terms": 5, "num_digits": 1}
+{"id": "346", "question": "What is -( -715886 - 601223   + (   28581 + 30204 ) +     177033 ) - -358486?", "answer": "1439777", "num_terms": 6, "num_digits": 6}
+{"id": "347", "question": "-1066 - -9664 - 3555 - -3790 =", "answer": "8833", "num_terms": 4, "num_digits": 4}
+{"id": "348", "question": "-758243 + -860538 = ?", "answer": "-1618781", "num_terms": 2, "num_digits": 6}
+{"id": "349", "question": "What is   753 * -464   +     559   +   -191 + 947?", "answer": "-348077", "num_terms": 5, "num_digits": 3}
+{"id": "350", "question": "-( -( 9 +   1 ) - -3 * -8 -     0   * -7 )", "answer": "34", "num_terms": 6, "num_digits": 1}
+{"id": "351", "question": "What is 3   + 9 +   3?", "answer": "15", "num_terms": 3, "num_digits": 1}
+{"id": "352", "question": "Solve 3071 + 7365 + -1938     + 8625 + 5184", "answer": "22307", "num_terms": 5, "num_digits": 4}
+{"id": "353", "question": "8 + 3 * 5 + -3 - -1 =", "answer": "21", "num_terms": 5, "num_digits": 1}
+{"id": "354", "question": "Solve -( 385 + -824 + 885 + (   -691 + -370 ) )", "answer": "615", "num_terms": 5, "num_digits": 3}
+{"id": "355", "question": "What is ( -( 70 + -89 + -2 ) - 97 + 51     )?", "answer": "-25", "num_terms": 5, "num_digits": 2}
+{"id": "356", "question": "89 * -22", "answer": "-1958", "num_terms": 2, "num_digits": 2}
+{"id": "357", "question": "What is -93968 + -36309     + -2118 + 49923?", "answer": "-82472", "num_terms": 4, "num_digits": 5}
+{"id": "358", "question": "Solve 312     - -553 - -486   - 507   +   87 + -423", "answer": "508", "num_terms": 6, "num_digits": 3}
+{"id": "359", "question": "What is ( ( 28212   - 43109 ) )?", "answer": "-14897", "num_terms": 2, "num_digits": 5}
+{"id": "360", "question": "What is 2635 - -9197 + 379 -   -5104 - -9542?", "answer": "26857", "num_terms": 5, "num_digits": 4}
+{"id": "361", "question": "-( 25 * 86 -   12 ) + ( -82     - 56 ) =", "answer": "-2276", "num_terms": 5, "num_digits": 2}
+{"id": "362", "question": "Solve 17199 - 9315 + -45092 - 80429", "answer": "-117637", "num_terms": 4, "num_digits": 5}
+{"id": "363", "question": "What is -( -(   (   -594 * 243 ) ) )?", "answer": "-144342", "num_terms": 2, "num_digits": 3}
+{"id": "364", "question": "What is     -8868 * -729 - 6768 + 6276?", "answer": "6464280", "num_terms": 4, "num_digits": 4}
+{"id": "365", "question": "-8   * 4 * 3 *   -5", "answer": "480", "num_terms": 4, "num_digits": 1}
+{"id": "366", "question": "3893 + -540721 =", "answer": "-536828", "num_terms": 2, "num_digits": 6}
+{"id": "367", "question": "300   * -189 +   45 - 464 * -150   * -917 = ?", "answer": "-63879855", "num_terms": 6, "num_digits": 3}
+{"id": "368", "question": "710 + 545 * -475 - -599   -   839 - -755 = ?", "answer": "-257650", "num_terms": 6, "num_digits": 3}
+{"id": "369", "question": "2 * 28     - 20 = ?", "answer": "36", "num_terms": 3, "num_digits": 2}
+{"id": "370", "question": "Solve -30 + -39   * 15 + 45 - -40", "answer": "-530", "num_terms": 5, "num_digits": 2}
+{"id": "371", "question": "( -42 - 572 - -697 ) =", "answer": "83", "num_terms": 3, "num_digits": 3}
+{"id": "372", "question": "105 * -663 + -296 * 881 =", "answer": "-330391", "num_terms": 4, "num_digits": 3}
+{"id": "373", "question": "  ( -951   + -394 ) + -619 * -862 - 948", "answer": "531285", "num_terms": 5, "num_digits": 3}
+{"id": "374", "question": "What is 435 -     764 - 542 *   -134 * 944?", "answer": "68560503", "num_terms": 5, "num_digits": 3}
+{"id": "375", "question": "430 * -643 = ?", "answer": "-276490", "num_terms": 2, "num_digits": 3}
+{"id": "376", "question": "What is -682 + -592 - -4 + -988 -     583 - -380?", "answer": "-2461", "num_terms": 6, "num_digits": 3}
+{"id": "377", "question": "76 *     -245 * 114 + -142 -       -428 =", "answer": "-2122394", "num_terms": 5, "num_digits": 3}
+{"id": "378", "question": "-( -51   * -45 +   -55 ) - -62 =", "answer": "-2178", "num_terms": 4, "num_digits": 2}
+{"id": "379", "question": "4152 + (   9872 + -5827 ) - -4846", "answer": "13043", "num_terms": 4, "num_digits": 4}
+{"id": "380", "question": "Solve 332 - -378 * 240 - 883", "answer": "90169", "num_terms": 4, "num_digits": 3}
+{"id": "381", "question": "-178691 -     503745 - 127028", "answer": "-809464", "num_terms": 3, "num_digits": 6}
+{"id": "382", "question": "128 * 682 -   -592 = ?", "answer": "87888", "num_terms": 3, "num_digits": 3}
+{"id": "383", "question": "-68 - -89 = ?", "answer": "21", "num_terms": 2, "num_digits": 2}
+{"id": "384", "question": "What is   -6864 + 5058 * -4572 +     -842?", "answer": "-23132882", "num_terms": 4, "num_digits": 4}
+{"id": "385", "question": "54 * 4 + -44 -   -9 =", "answer": "181", "num_terms": 4, "num_digits": 2}
+{"id": "386", "question": "What is 2743 * 1781?", "answer": "4885283", "num_terms": 2, "num_digits": 4}
+{"id": "387", "question": "Solve -1181 - -1484", "answer": "303", "num_terms": 2, "num_digits": 4}
+{"id": "388", "question": "Solve     (   ( -1183 + 5157 ) *   ( -1950 +   -4370   ) ) - 6414 * 2905", "answer": "-43748350", "num_terms": 6, "num_digits": 4}
+{"id": "389", "question": "-2 +   537 + -558 - -78 * 330 =", "answer": "25717", "num_terms": 5, "num_digits": 3}
+{"id": "390", "question": "  5   - (   -5 - 5 ) * -5 =", "answer": "-45", "num_terms": 4, "num_digits": 1}
+{"id": "391", "question": "What is -44788 + -82638 +   -90179 - 90642 - -82675?", "answer": "-225572", "num_terms": 5, "num_digits": 5}
+{"id": "392", "question": "79 * 3 - 46   - -23 + -58 = ?", "answer": "156", "num_terms": 5, "num_digits": 2}
+{"id": "393", "question": "-7 - -1 + 7 + 6 * -2 * -8 = ?", "answer": "97", "num_terms": 6, "num_digits": 1}
+{"id": "394", "question": "What is 81   + -90 + 51 + -72?", "answer": "-30", "num_terms": 4, "num_digits": 2}
+{"id": "395", "question": "( ( -861471 + -934192 ) ) = ?", "answer": "-1795663", "num_terms": 2, "num_digits": 6}
+{"id": "396", "question": "    -( 93 * 80 +     -98 ) + 25   - -62 =", "answer": "-7255", "num_terms": 5, "num_digits": 2}
+{"id": "397", "question": "Solve -( -( 12   * 17   ) ) * 38", "answer": "7752", "num_terms": 3, "num_digits": 2}
+{"id": "398", "question": "  -457 - 826 * 746", "answer": "-616653", "num_terms": 3, "num_digits": 3}
+{"id": "399", "question": "3009 + -7506 - 7540 = ?", "answer": "-12037", "num_terms": 3, "num_digits": 4}
+{"id": "400", "question": "Solve -843 + 748 + -864 - -767", "answer": "-192", "num_terms": 4, "num_digits": 3}
+{"id": "401", "question": "Solve 68435 - -47803 + -90463 - -50695   + -95511", "answer": "-19041", "num_terms": 5, "num_digits": 5}
+{"id": "402", "question": "24107   - -68607 = ?", "answer": "92714", "num_terms": 2, "num_digits": 5}
+{"id": "403", "question": "Solve 52628 + -87134 - 99396", "answer": "-133902", "num_terms": 3, "num_digits": 5}
+{"id": "404", "question": "Solve ( (   -317 - 518 + -719 + -806 )   * -781 )   - -39", "answer": "1843199", "num_terms": 6, "num_digits": 3}
+{"id": "405", "question": "7137 - 6144 * -8054 =", "answer": "49490913", "num_terms": 3, "num_digits": 4}
+{"id": "406", "question": "What is   ( -( 58665 -   -99619 ) + -( 51157 +     75905   ) ) + 86403?", "answer": "-198943", "num_terms": 5, "num_digits": 5}
+{"id": "407", "question": "-(   -43 - -65 + 66 ) -   42 * 65 = ?", "answer": "-2818", "num_terms": 5, "num_digits": 2}
+{"id": "408", "question": "-( -61 + 97 ) * ( -52 + 85 ) =", "answer": "-1188", "num_terms": 4, "num_digits": 2}
+{"id": "409", "question": "-2970 + 2153   + -8800   - -9616 * 3407 + -811 = ?", "answer": "32751284", "num_terms": 6, "num_digits": 4}
+{"id": "410", "question": "Solve -(   ( (   ( -( ( 61 * 71 ) ) ) - -55 +   89 ) )   +   -49 + -66 )", "answer": "4302", "num_terms": 6, "num_digits": 2}
+{"id": "411", "question": "Solve 8269 +   643433", "answer": "651702", "num_terms": 2, "num_digits": 6}
+{"id": "412", "question": "  -258998 - 409661 = ?", "answer": "-668659", "num_terms": 2, "num_digits": 6}
+{"id": "413", "question": "Solve -87 - -20 + 48 - 83 + 61 - -86", "answer": "45", "num_terms": 6, "num_digits": 2}
+{"id": "414", "question": "  -84 -   -68 - 36 =", "answer": "-52", "num_terms": 3, "num_digits": 2}
+{"id": "415", "question": "-( 75 + -24 ) = ?", "answer": "-51", "num_terms": 2, "num_digits": 2}
+{"id": "416", "question": "Solve -( -( 497 + 429 * 63 ) ) + 992 + -46", "answer": "28470", "num_terms": 5, "num_digits": 3}
+{"id": "417", "question": "What is 105 - 86   - -297 +   -165 + -650 * -677?", "answer": "440201", "num_terms": 6, "num_digits": 3}
+{"id": "418", "question": "594 - 9", "answer": "585", "num_terms": 2, "num_digits": 3}
+{"id": "419", "question": "4295 * 5906 =", "answer": "25366270", "num_terms": 2, "num_digits": 4}
+{"id": "420", "question": "Solve (   -70 + ( -(   23 * 41 * 5 )   ) + -40 ) * 58", "answer": "-279850", "num_terms": 6, "num_digits": 2}
+{"id": "421", "question": "46253 - -69141 - 9499 + -43401 - 47236 =", "answer": "15258", "num_terms": 5, "num_digits": 5}
+{"id": "422", "question": "What is   -( -541 + -986   * -(   -887   +   708   - 32 + -846 ) )?", "answer": "1042743", "num_terms": 6, "num_digits": 3}
+{"id": "423", "question": "Solve 7 * 8 -   -7     + -3 -   -7     + 2", "answer": "69", "num_terms": 6, "num_digits": 1}
+{"id": "424", "question": "Solve   47 - -3   + -51 +   15", "answer": "14", "num_terms": 4, "num_digits": 2}
+{"id": "425", "question": "( -52 + -58 )", "answer": "-110", "num_terms": 2, "num_digits": 2}
+{"id": "426", "question": "What is   ( -( -( -127 + 792 ) * 796 ) )?", "answer": "529340", "num_terms": 3, "num_digits": 3}
+{"id": "427", "question": "  -48786   - -155562 - 888093 - 803763 + 603349", "answer": "-981731", "num_terms": 5, "num_digits": 6}
+{"id": "428", "question": "-3880 + 4812 - 2467 + -7919 * 6217 =", "answer": "-49233958", "num_terms": 5, "num_digits": 4}
+{"id": "429", "question": "-4 - -35 + 35   - 18 * 1 + -64 =", "answer": "-16", "num_terms": 6, "num_digits": 2}
+{"id": "430", "question": "Solve ( -37570 - -16816   ) + 62732 - 82748", "answer": "-40770", "num_terms": 4, "num_digits": 5}
+{"id": "431", "question": "-13 * -13 * (   -( -(   -67 - 58 ) ) ) =", "answer": "-21125", "num_terms": 4, "num_digits": 2}
+{"id": "432", "question": "What is -988 - -303?", "answer": "-685", "num_terms": 2, "num_digits": 3}
+{"id": "433", "question": "What is 23644 - 74367?", "answer": "-50723", "num_terms": 2, "num_digits": 5}
+{"id": "434", "question": "( -722 - -683 * 930 ) + -815 *   673", "answer": "85973", "num_terms": 5, "num_digits": 3}
+{"id": "435", "question": "Solve -19243 - 9544 + (   3045 - -35214 +   49696 - -31570 )", "answer": "90738", "num_terms": 6, "num_digits": 5}
+{"id": "436", "question": "What is ( 9   + -5 * 9   )     * ( 6   - -8 )?", "answer": "-504", "num_terms": 5, "num_digits": 1}
+{"id": "437", "question": "What is -(   -90 -     11 ) - -96 * -54 -   99?", "answer": "-5182", "num_terms": 5, "num_digits": 2}
+{"id": "438", "question": "What is 2 - 3 +   -9?", "answer": "-10", "num_terms": 3, "num_digits": 1}
+{"id": "439", "question": "    893 + -565 + -468 + 819 *   -947 + 906 =", "answer": "-774827", "num_terms": 6, "num_digits": 3}
+{"id": "440", "question": "What is -( 952       + 696 * -545 )?", "answer": "378368", "num_terms": 3, "num_digits": 3}
+{"id": "441", "question": "        (   -( -4348 + -1766 - -5515 ) ) - 4228", "answer": "-3629", "num_terms": 4, "num_digits": 4}
+{"id": "442", "question": "What is 2 -     -6 + 9 + -6 - -8 - -3?", "answer": "22", "num_terms": 6, "num_digits": 1}
+{"id": "443", "question": "-9 * 4 + 2 = ?", "answer": "-34", "num_terms": 3, "num_digits": 1}
+{"id": "444", "question": "Solve   5   * 5", "answer": "25", "num_terms": 2, "num_digits": 1}
+{"id": "445", "question": "-(   ( 1   + 1 + -1 * -( -( ( -( 5 * -6 ) )   ) -   8 ) ) ) =", "answer": "36", "num_terms": 6, "num_digits": 1}
+{"id": "446", "question": "  18 * -56", "answer": "-1008", "num_terms": 2, "num_digits": 2}
+{"id": "447", "question": "What is ( 66 * -78 ) + 73?", "answer": "-5075", "num_terms": 3, "num_digits": 2}
+{"id": "448", "question": "What is ( -( -(   -915 - -718 - -190 ) - 542 * 233 ) )?", "answer": "126279", "num_terms": 5, "num_digits": 3}
+{"id": "449", "question": "Solve 22 *   -99", "answer": "-2178", "num_terms": 2, "num_digits": 2}
+{"id": "450", "question": "-9 + 2 - 0 - -5 - -6 -   -8 = ?", "answer": "12", "num_terms": 6, "num_digits": 1}
+{"id": "451", "question": "What is 3844 * -2559?", "answer": "-9836796", "num_terms": 2, "num_digits": 4}
+{"id": "452", "question": "-5878   +   6865 * 737 =", "answer": "5053627", "num_terms": 3, "num_digits": 4}
+{"id": "453", "question": "What is -( -(   601 * -129 +   756 ) - -( 750 * 578 ) )?", "answer": "-510273", "num_terms": 5, "num_digits": 3}
+{"id": "454", "question": "Solve -352   * -862 - -943 + -838 +   453", "answer": "303982", "num_terms": 5, "num_digits": 3}
+{"id": "455", "question": "( 496 + -890   ) + 507 - -299 + -119", "answer": "293", "num_terms": 5, "num_digits": 3}
+{"id": "456", "question": "  -( -( 417299 - -466348 ) ) - -20160 - 551405 + 824251 + -766369 = ?", "answer": "410284", "num_terms": 6, "num_digits": 6}
+{"id": "457", "question": "  -8993 + -( -9586   * 7790   ) =", "answer": "74665947", "num_terms": 3, "num_digits": 4}
+{"id": "458", "question": "What is -( -( -(   96 * -21   )     ) )?", "answer": "2016", "num_terms": 2, "num_digits": 2}
+{"id": "459", "question": "-47 *   67 + 52 - 34 =", "answer": "-3131", "num_terms": 4, "num_digits": 2}
+{"id": "460", "question": "-( 83 *     -57 ) + -88 + -52   + -99 + 78", "answer": "4570", "num_terms": 6, "num_digits": 2}
+{"id": "461", "question": "Solve ( -( 9 *   6 )   ) - -( -3 - 4 )", "answer": "-61", "num_terms": 4, "num_digits": 1}
+{"id": "462", "question": "Solve 860 +     4284 - -1196 + -7580 +   2878", "answer": "1638", "num_terms": 5, "num_digits": 4}
+{"id": "463", "question": "Solve -( -356   + -56 ) - -815 * 532 + 0   - -211", "answer": "434203", "num_terms": 6, "num_digits": 3}
+{"id": "464", "question": "-1338   * -1270 = ?", "answer": "1699260", "num_terms": 2, "num_digits": 4}
+{"id": "465", "question": "What is   7   + -9 * -5 + -9 *   9?", "answer": "-29", "num_terms": 5, "num_digits": 1}
+{"id": "466", "question": "-7840 + 1516", "answer": "-6324", "num_terms": 2, "num_digits": 4}
+{"id": "467", "question": "What is   -194 -   (   ( 689 + 217 + 108 ) -   -780 )?", "answer": "-1988", "num_terms": 5, "num_digits": 3}
+{"id": "468", "question": "What is   -205 + -931 + -( 320 + -( -849 * 469 ) - -461   )?", "answer": "-400098", "num_terms": 6, "num_digits": 3}
+{"id": "469", "question": "-670 * -287 + 11", "answer": "192301", "num_terms": 3, "num_digits": 3}
+{"id": "470", "question": "Solve 816 + -818 - 628 + 263 + -423 *   -314", "answer": "132455", "num_terms": 6, "num_digits": 3}
+{"id": "471", "question": "Solve -527 + -141 * 633   +   -62 - 67", "answer": "-89909", "num_terms": 5, "num_digits": 3}
+{"id": "472", "question": "11 * -74", "answer": "-814", "num_terms": 2, "num_digits": 2}
+{"id": "473", "question": "573729 - 4012 =", "answer": "569717", "num_terms": 2, "num_digits": 6}
+{"id": "474", "question": "  ( -( -18475 +   72323 ) ) =", "answer": "-53848", "num_terms": 2, "num_digits": 5}
+{"id": "475", "question": "-875933 - -418199 - -415395", "answer": "-42339", "num_terms": 3, "num_digits": 6}
+{"id": "476", "question": "  (   379 + -738 +   -896 - 920 * 426 )", "answer": "-393175", "num_terms": 5, "num_digits": 3}
+{"id": "477", "question": "What is 398 +   -294       * 625 * -527 - -58?", "answer": "96836706", "num_terms": 5, "num_digits": 3}
+{"id": "478", "question": "What is -4785   * ( -1360     + 2685 - -4684 )?", "answer": "-28753065", "num_terms": 4, "num_digits": 4}
+{"id": "479", "question": "3 + -7 *   7 - 2 - 0 =", "answer": "-48", "num_terms": 5, "num_digits": 1}
+{"id": "480", "question": "9809 - -4518 - -3781 + 2627 + ( (   -( -( -5042   + 6866 ) ) ) ) =", "answer": "22559", "num_terms": 6, "num_digits": 4}
+{"id": "481", "question": "Solve ( -30   - -1   *   53 ) * -83", "answer": "-1909", "num_terms": 4, "num_digits": 2}
+{"id": "482", "question": "558 - -338 = ?", "answer": "896", "num_terms": 2, "num_digits": 3}
+{"id": "483", "question": "-38 + ( 84 * -69 - -1 + -86 )", "answer": "-5919", "num_terms": 5, "num_digits": 2}
+{"id": "484", "question": "What is -67376   -   -50060 + -320703 - -605105?", "answer": "267086", "num_terms": 4, "num_digits": 6}
+{"id": "485", "question": "What is 2 - (   -5 - ( 1 - -6 ) - 0 + -3 )?", "answer": "17", "num_terms": 6, "num_digits": 1}
+{"id": "486", "question": "473 - -( 863 + -653 ) =", "answer": "683", "num_terms": 3, "num_digits": 3}
+{"id": "487", "question": "-( 602 - -735 )", "answer": "-1337", "num_terms": 2, "num_digits": 3}
+{"id": "488", "question": "-50864 - 59157 =", "answer": "-110021", "num_terms": 2, "num_digits": 5}
+{"id": "489", "question": "Solve -6766 + 2991 + 1608", "answer": "-2167", "num_terms": 3, "num_digits": 4}
+{"id": "490", "question": "Solve 801517 - -( ( -449171 + -695601 ) )", "answer": "-343255", "num_terms": 3, "num_digits": 6}
+{"id": "491", "question": "What is   373 * 160 + -634   * -170?", "answer": "167460", "num_terms": 4, "num_digits": 3}
+{"id": "492", "question": "-8 -   3 * 6 = ?", "answer": "-26", "num_terms": 3, "num_digits": 1}
+{"id": "493", "question": "  ( (     -( -5226   - 49076 ) ) )", "answer": "54302", "num_terms": 2, "num_digits": 5}
+{"id": "494", "question": "What is (   41553 -   687901     + -873755 - 701217 ) + -468118 +   -668029?", "answer": "-3357467", "num_terms": 6, "num_digits": 6}
+{"id": "495", "question": "Solve 4 -   -4 + 5", "answer": "13", "num_terms": 3, "num_digits": 1}
+{"id": "496", "question": "Solve 4675   *   4751 - -7082 -   -3403 - 3980", "answer": "22217430", "num_terms": 5, "num_digits": 4}
+{"id": "497", "question": "What is 8529   * 1735   +   -2701?", "answer": "14795114", "num_terms": 3, "num_digits": 4}
+{"id": "498", "question": "Solve 8395 + -5212 + -8435 * 6401", "answer": "-53989252", "num_terms": 4, "num_digits": 4}
+{"id": "499", "question": "-489 + 982 + 416 + -764 - 560 +   -19", "answer": "-434", "num_terms": 6, "num_digits": 3}
+{"id": "500", "question": "What is (     -696 * -888 + -710 * 792 )?", "answer": "55728", "num_terms": 4, "num_digits": 3}
+{"id": "501", "question": "Solve ( -81968 - 44848   )", "answer": "-126816", "num_terms": 2, "num_digits": 5}
+{"id": "502", "question": "813   + ( 374 * -722 + -600 ) -   -457 - -574 =", "answer": "-268784", "num_terms": 6, "num_digits": 3}
+{"id": "503", "question": "Solve   -( -( -414 + -46 ) - -923 - 724 ) - -682 +     940", "answer": "963", "num_terms": 6, "num_digits": 3}
+{"id": "504", "question": "-97 + -43", "answer": "-140", "num_terms": 2, "num_digits": 2}
+{"id": "505", "question": "Solve -( -7 - -( 0 +   -8 ) - (   -( -( ( -1 + 2 ) )   ) ) )", "answer": "16", "num_terms": 5, "num_digits": 1}
+{"id": "506", "question": "  -66 + -87 = ?", "answer": "-153", "num_terms": 2, "num_digits": 2}
+{"id": "507", "question": "Solve -54 - 74 - -( -50   * 78 )", "answer": "-4028", "num_terms": 4, "num_digits": 2}
+{"id": "508", "question": "What is -4 + 2 * 3 * -7?", "answer": "-46", "num_terms": 4, "num_digits": 1}
+{"id": "509", "question": "985   * ( ( -6494 + -8571 - -4854 ) ) + -4207 = ?", "answer": "-10062042", "num_terms": 5, "num_digits": 4}
+{"id": "510", "question": "-27   * -(   -76   - 95   - 51     * 53 ) * 48", "answer": "-3724704", "num_terms": 6, "num_digits": 2}
+{"id": "511", "question": "-331 + -499", "answer": "-830", "num_terms": 2, "num_digits": 3}
+{"id": "512", "question": "What is -1879 - ( -3778 + -3409 + -6751 ) * 1447?", "answer": "20166407", "num_terms": 5, "num_digits": 4}
+{"id": "513", "question": "What is 4 * ( -( -1 + -5 - 4 )   ) + 7?", "answer": "47", "num_terms": 5, "num_digits": 1}
+{"id": "514", "question": "Solve 14786 * 62198 - 26991 + 45031 * -19523", "answer": "40492424", "num_terms": 5, "num_digits": 5}
+{"id": "515", "question": "9721 + -9407 = ?", "answer": "314", "num_terms": 2, "num_digits": 4}
+{"id": "516", "question": "113210 -   -130845 =", "answer": "244055", "num_terms": 2, "num_digits": 6}
+{"id": "517", "question": "-902 + ( 220 + -194 -   363 ) - 145 =", "answer": "-1384", "num_terms": 5, "num_digits": 3}
+{"id": "518", "question": "-4075 + 9956 + -336 - -9036 =", "answer": "14581", "num_terms": 4, "num_digits": 4}
+{"id": "519", "question": "Solve -2405 * -2619 -   -9799 - -5504 - ( 9528 + -1836 )", "answer": "6306306", "num_terms": 6, "num_digits": 4}
+{"id": "520", "question": "  -( ( -9225 +   86857 ) ) - 6452 = ?", "answer": "-84084", "num_terms": 3, "num_digits": 5}
+{"id": "521", "question": "What is -2452 - -2960 - -5374 - -(   5115 +   1679 )?", "answer": "12676", "num_terms": 5, "num_digits": 4}
+{"id": "522", "question": "5703 -   -( (       2978 + 9257   * 8861 - 4091     ) ) = ?", "answer": "82030867", "num_terms": 5, "num_digits": 4}
+{"id": "523", "question": "Solve 89 * 99 * -23 * 50", "answer": "-10132650", "num_terms": 4, "num_digits": 2}
+{"id": "524", "question": "What is 747755 +   -18511?", "answer": "729244", "num_terms": 2, "num_digits": 6}
+{"id": "525", "question": "( -(   94 * 92 ) ) + 73   -     -94 * 91 + 48", "answer": "27", "num_terms": 6, "num_digits": 2}
+{"id": "526", "question": "Solve 801 + -55 + -179 +   911", "answer": "1478", "num_terms": 4, "num_digits": 3}
+{"id": "527", "question": "Solve -( ( 4973 +   7849 * 2394 )   )", "answer": "-18795479", "num_terms": 3, "num_digits": 4}
+{"id": "528", "question": "Solve 787 * 883 -   ( ( -722 - -983 ) ) - -3", "answer": "694663", "num_terms": 5, "num_digits": 3}
+{"id": "529", "question": "9885 * -9882 = ?", "answer": "-97683570", "num_terms": 2, "num_digits": 4}
+{"id": "530", "question": "8 - 5   * 2 *   -2 * -2 + 0 =", "answer": "-32", "num_terms": 6, "num_digits": 1}
+{"id": "531", "question": "-32   +     -89 - -82 * -56 + 57 + 16", "answer": "-4640", "num_terms": 6, "num_digits": 2}
+{"id": "532", "question": "Solve ( -62199 - -92617 )", "answer": "30418", "num_terms": 2, "num_digits": 5}
+{"id": "533", "question": "-79 -   -23 +   -25     + -( -55   - -72   ) =", "answer": "-98", "num_terms": 5, "num_digits": 2}
+{"id": "534", "question": "    1810 + 3411 *   1108 -   5591   * 257", "answer": "2344311", "num_terms": 5, "num_digits": 4}
+{"id": "535", "question": "-(   -( -68555 + -33445   ) ) - 94900 =", "answer": "-196900", "num_terms": 3, "num_digits": 5}
+{"id": "536", "question": "What is   -( -623 -   -809 ) *   -968?", "answer": "180048", "num_terms": 3, "num_digits": 3}
+{"id": "537", "question": "( 61   -   -19 + -66 -       -79   ) * 55", "answer": "5115", "num_terms": 5, "num_digits": 2}
+{"id": "538", "question": "-( 9879 * 3554 - 5695 )", "answer": "-35104271", "num_terms": 3, "num_digits": 4}
+{"id": "539", "question": "-32152 + 34001", "answer": "1849", "num_terms": 2, "num_digits": 5}
+{"id": "540", "question": "Solve 0 *   9 + -7 - 0 + -8   - 3", "answer": "-18", "num_terms": 6, "num_digits": 1}
+{"id": "541", "question": "-696     *   753 +     -655 + -591 * 406 =", "answer": "-764689", "num_terms": 5, "num_digits": 3}
+{"id": "542", "question": "Solve 7 * 9 * -7 +   -1 + 3 + 9", "answer": "-430", "num_terms": 6, "num_digits": 1}
+{"id": "543", "question": "-75     * -37 - -75 =", "answer": "2850", "num_terms": 3, "num_digits": 2}
+{"id": "544", "question": "( -( -256 +         562 ) ) + -938   - -341 - 933 * -419", "answer": "390024", "num_terms": 6, "num_digits": 3}
+{"id": "545", "question": "Solve 79993 - 64717", "answer": "15276", "num_terms": 2, "num_digits": 5}
+{"id": "546", "question": "What is -935 + -48?", "answer": "-983", "num_terms": 2, "num_digits": 3}
+{"id": "547", "question": "      -5 * 7 =", "answer": "-35", "num_terms": 2, "num_digits": 1}
+{"id": "548", "question": "-( -( -947249 + 304511   ) ) + -232545 - 508227 = ?", "answer": "-1383510", "num_terms": 4, "num_digits": 6}
+{"id": "549", "question": "What is 732353   - -173216?", "answer": "905569", "num_terms": 2, "num_digits": 6}
+{"id": "550", "question": "-( -( -(   ( ( -(   340315 + -968448 ) ) ) + 955908 ) ) + 49832 ) =", "answer": "-1633873", "num_terms": 4, "num_digits": 6}
+{"id": "551", "question": "-(     -5945 + -3591 ) = ?", "answer": "9536", "num_terms": 2, "num_digits": 4}
+{"id": "552", "question": "-( -( (   -170 - 774 )   ) +   -( -627 + 670 )   -   -598 ) * -831", "answer": "1245669", "num_terms": 6, "num_digits": 3}
+{"id": "553", "question": "-( 96403 + -59213 )", "answer": "-37190", "num_terms": 2, "num_digits": 5}
+{"id": "554", "question": "192   * -( -253 + 288     + -842 ) + -308     *   -660 =", "answer": "358224", "num_terms": 6, "num_digits": 3}
+{"id": "555", "question": "-( (   -( -41 + 15 )   - -98 ) ) =", "answer": "-124", "num_terms": 3, "num_digits": 2}
+{"id": "556", "question": "  -4682   + -( -( ( 4500 *       1683 )     )   )", "answer": "7568818", "num_terms": 3, "num_digits": 4}
+{"id": "557", "question": "Solve 814 + 154 * -6937 + -9440", "answer": "-1076924", "num_terms": 4, "num_digits": 4}
+{"id": "558", "question": "What is   8 - 1   * -6 + 5 - -6?", "answer": "25", "num_terms": 5, "num_digits": 1}
+{"id": "559", "question": "-60 - -25 - 95 =", "answer": "-130", "num_terms": 3, "num_digits": 2}
+{"id": "560", "question": "-95 + -56 = ?", "answer": "-151", "num_terms": 2, "num_digits": 3}
+{"id": "561", "question": "-( 481 + -556 + -532   * -967 ) + -392 =", "answer": "-514761", "num_terms": 5, "num_digits": 3}
+{"id": "562", "question": "Solve (   15 - -97 - 68 - 75   + -63 )", "answer": "-94", "num_terms": 5, "num_digits": 2}
+{"id": "563", "question": "-( (   -84940 + -494082 ) ) =", "answer": "579022", "num_terms": 2, "num_digits": 6}
+{"id": "564", "question": "Solve 0   +   8 - -6 - -1   * 9", "answer": "23", "num_terms": 5, "num_digits": 1}
+{"id": "565", "question": "-1   + -7 + 4 * -9 + 5 - -3 =", "answer": "-36", "num_terms": 6, "num_digits": 1}
+{"id": "566", "question": "Solve -( -429   - -112 + 876 * -989 )", "answer": "866681", "num_terms": 4, "num_digits": 3}
+{"id": "567", "question": "What is (   -( -7 + 9 ) ) + -8 - 9?", "answer": "-19", "num_terms": 4, "num_digits": 1}
+{"id": "568", "question": "    -( -8150 +   -5325 + 6267 ) - -7534 - 2180   - -4755 =", "answer": "17317", "num_terms": 6, "num_digits": 4}
+{"id": "569", "question": "368   * 290   - -484 - -789 +     824", "answer": "108817", "num_terms": 5, "num_digits": 3}
+{"id": "570", "question": "762 - -979 =", "answer": "1741", "num_terms": 2, "num_digits": 3}
+{"id": "571", "question": "-21484 + 35640 =", "answer": "14156", "num_terms": 2, "num_digits": 5}
+{"id": "572", "question": "What is -1764 + -4975 + -1664 * 7685?", "answer": "-12794579", "num_terms": 4, "num_digits": 4}
+{"id": "573", "question": "-( 94 - 15 + 42 ) - 51 - 66 +   -56 = ?", "answer": "-294", "num_terms": 6, "num_digits": 2}
+{"id": "574", "question": "6 + 65", "answer": "71", "num_terms": 2, "num_digits": 2}
+{"id": "575", "question": "What is -( 844 - -761 ) * -58 + 833 - 72?", "answer": "93851", "num_terms": 5, "num_digits": 3}
+{"id": "576", "question": "( -7164 - 8502 ) =", "answer": "-15666", "num_terms": 2, "num_digits": 4}
+{"id": "577", "question": "What is ( -449 - -122 - 27 ) - 559 + -661?", "answer": "-1574", "num_terms": 5, "num_digits": 3}
+{"id": "578", "question": "Solve 1   * 301", "answer": "301", "num_terms": 2, "num_digits": 3}
+{"id": "579", "question": "-188 * -231 + -( (   ( ( -246   * 807   ) ) )   ) = ?", "answer": "241950", "num_terms": 4, "num_digits": 3}
+{"id": "580", "question": "1058 + ( ( 2988 - -3086 ) ) + -6059 * -5555 = ?", "answer": "33664877", "num_terms": 5, "num_digits": 4}
+{"id": "581", "question": "-3 *   4 + 0 * -4 * (   -( 0     * -5 ) )", "answer": "-12", "num_terms": 6, "num_digits": 1}
+{"id": "582", "question": "-( (   -( -60 - 80 - 97 + 98 + -76 ) ) ) =", "answer": "-215", "num_terms": 5, "num_digits": 2}
+{"id": "583", "question": "-768 - -( -220 * -632 ) + 679 = ?", "answer": "138951", "num_terms": 4, "num_digits": 3}
+{"id": "584", "question": "-7 -   8 + 4 =", "answer": "-11", "num_terms": 3, "num_digits": 1}
+{"id": "585", "question": "Solve -789 - 808", "answer": "-1597", "num_terms": 2, "num_digits": 3}
+{"id": "586", "question": "What is -590 - -765?", "answer": "175", "num_terms": 2, "num_digits": 3}
+{"id": "587", "question": "Solve ( 7 * 5 + -4 * 4     )", "answer": "19", "num_terms": 4, "num_digits": 1}
+{"id": "588", "question": "645 * -218 *     334 + -315 =", "answer": "-46964055", "num_terms": 4, "num_digits": 3}
+{"id": "589", "question": "53 + 50 + -60 + -6 =", "answer": "37", "num_terms": 4, "num_digits": 2}
+{"id": "590", "question": "What is ( 429 + 104 + 1533 -   3924 - 7459 - -877 )?", "answer": "-8440", "num_terms": 6, "num_digits": 4}
+{"id": "591", "question": "What is ( -2 - 55 ) * 50 + -66 - 49?", "answer": "-2965", "num_terms": 5, "num_digits": 2}
+{"id": "592", "question": "Solve 4216 + -133 + -1904 - 7210 + -8399", "answer": "-13430", "num_terms": 5, "num_digits": 4}
+{"id": "593", "question": "What is 4 +   -98?", "answer": "-94", "num_terms": 2, "num_digits": 2}
+{"id": "594", "question": "  -( -( -27 * -44 - -95 )   + 63 * 21   ) = ?", "answer": "-40", "num_terms": 5, "num_digits": 2}
+{"id": "595", "question": "  -( -( -( 9 *   2 ) ) - -9 ) = ?", "answer": "-27", "num_terms": 3, "num_digits": 1}
+{"id": "596", "question": "Solve   629 -   -472", "answer": "1101", "num_terms": 2, "num_digits": 3}
+{"id": "597", "question": "Solve   -9582 + -3562 *   -4443 + 1457", "answer": "15817841", "num_terms": 4, "num_digits": 4}
+{"id": "598", "question": "-10 * ( -279 - -605 )   - 240 +   ( 493 * -342 ) = ?", "answer": "-172106", "num_terms": 6, "num_digits": 3}
+{"id": "599", "question": "-( 8 +   -7 * -3 ) * 3", "answer": "-87", "num_terms": 4, "num_digits": 1}
+{"id": "600", "question": "99777 - -88840", "answer": "188617", "num_terms": 2, "num_digits": 5}
+{"id": "601", "question": "Solve   74 * 54   * 39 *   -( -79 + 75 + -3   )", "answer": "1090908", "num_terms": 6, "num_digits": 2}
+{"id": "602", "question": "  3352 + -1867   - 8882 - -9909 - -9554 = ?", "answer": "12066", "num_terms": 5, "num_digits": 4}
+{"id": "603", "question": "-8639     - -2178", "answer": "-6461", "num_terms": 2, "num_digits": 4}
+{"id": "604", "question": "278     * -977 + -757 + -879 * -514 =", "answer": "179443", "num_terms": 5, "num_digits": 3}
+{"id": "605", "question": "2872 +   63390 = ?", "answer": "66262", "num_terms": 2, "num_digits": 5}
+{"id": "606", "question": "  -440 * 210 + -910 - -( -( 53 + 142 ) ) = ?", "answer": "-93505", "num_terms": 5, "num_digits": 3}
+{"id": "607", "question": "  -233 + 395", "answer": "162", "num_terms": 2, "num_digits": 3}
+{"id": "608", "question": "356 - 1366 * ( -1622   - -3145 ) +   80", "answer": "-2079982", "num_terms": 5, "num_digits": 4}
+{"id": "609", "question": "563 + -( 761 * 337 ) = ?", "answer": "-255894", "num_terms": 3, "num_digits": 3}
+{"id": "610", "question": "-2   * -9 * -1 = ?", "answer": "-18", "num_terms": 3, "num_digits": 1}
+{"id": "611", "question": "( 55   * 56 ) + -17 + -15 =", "answer": "3048", "num_terms": 4, "num_digits": 2}
+{"id": "612", "question": "What is 20 + -47 + 86?", "answer": "59", "num_terms": 3, "num_digits": 2}
+{"id": "613", "question": "-3206 * -8284 = ?", "answer": "26558504", "num_terms": 2, "num_digits": 4}
+{"id": "614", "question": "8651 + 4081 + -9548 + -1968 * -3744", "answer": "7371376", "num_terms": 5, "num_digits": 4}
+{"id": "615", "question": "What is 465934 + -711703 + 969324?", "answer": "723555", "num_terms": 3, "num_digits": 6}
+{"id": "616", "question": "392 - 56 - 407 -   277 -     390   * -505 = ?", "answer": "196602", "num_terms": 6, "num_digits": 3}
+{"id": "617", "question": "What is (   ( -268 +   -477 - -781 + -641 - 765 ) )?", "answer": "-1370", "num_terms": 5, "num_digits": 3}
+{"id": "618", "question": "-50754 + -143923 = ?", "answer": "-194677", "num_terms": 2, "num_digits": 6}
+{"id": "619", "question": "( 78 -   39 * -92 )", "answer": "3666", "num_terms": 3, "num_digits": 2}
+{"id": "620", "question": "8870 - -5578 - 1031 + 8195 - -6411 + 2755", "answer": "30778", "num_terms": 6, "num_digits": 4}
+{"id": "621", "question": "-( 7 * -5 * -( -( 4 + -2 ) ) ) =", "answer": "70", "num_terms": 4, "num_digits": 1}
+{"id": "622", "question": "-9918 - -4042", "answer": "-5876", "num_terms": 2, "num_digits": 4}
+{"id": "623", "question": "What is 5 * -5   - 2   - 9?", "answer": "-36", "num_terms": 4, "num_digits": 1}
+{"id": "624", "question": "What is -5035 +   5451?", "answer": "416", "num_terms": 2, "num_digits": 4}
+{"id": "625", "question": "Solve 820   * -425 - -85 * -338", "answer": "-377230", "num_terms": 4, "num_digits": 3}
+{"id": "626", "question": "  -( 5696 - -5054   ) + -6435 + -6247 *   9747", "answer": "-60906694", "num_terms": 5, "num_digits": 4}
+{"id": "627", "question": "Solve -8 + -8 - 9 + -2 - 9", "answer": "-36", "num_terms": 5, "num_digits": 1}
+{"id": "628", "question": "Solve ( 7 * 4 )   * -( 1 - 6 - -2 )", "answer": "84", "num_terms": 5, "num_digits": 1}
+{"id": "629", "question": "-( 524 + 799   ) = ?", "answer": "-1323", "num_terms": 2, "num_digits": 3}
+{"id": "630", "question": "(   ( ( -( -115 + 256   )   ) - 22 *   356 ) ) = ?", "answer": "-7973", "num_terms": 4, "num_digits": 3}
+{"id": "631", "question": "What is -55 - -3 * -82?", "answer": "-301", "num_terms": 3, "num_digits": 2}
+{"id": "632", "question": "-173 - 5432 = ?", "answer": "-5605", "num_terms": 2, "num_digits": 4}
+{"id": "633", "question": "What is   -831 * -2   -   518 * -764 - -869 - -310?", "answer": "398593", "num_terms": 6, "num_digits": 3}
+{"id": "634", "question": "What is -65 *   -31?", "answer": "2015", "num_terms": 2, "num_digits": 2}
+{"id": "635", "question": "  ( -75414 -   61027 ) + -20195   - 5803   + -22991 =", "answer": "-185430", "num_terms": 5, "num_digits": 5}
+{"id": "636", "question": "What is   46 * -( ( 64 + ( ( -93 + -99 )   ) ) ) + -12?", "answer": "5876", "num_terms": 5, "num_digits": 2}
+{"id": "637", "question": "( 3 * 7   )", "answer": "21", "num_terms": 2, "num_digits": 1}
+{"id": "638", "question": "  (   -1372 + -3571 + 3247 )", "answer": "-1696", "num_terms": 3, "num_digits": 4}
+{"id": "639", "question": "-28   + -18   + -52", "answer": "-98", "num_terms": 3, "num_digits": 2}
+{"id": "640", "question": "Solve   ( -58496 + -12041 ) -   -12638", "answer": "-57899", "num_terms": 3, "num_digits": 5}
+{"id": "641", "question": "What is -8213 * 9115 -   4329 - -( -932 * -4188   )?", "answer": "-70962608", "num_terms": 5, "num_digits": 4}
+{"id": "642", "question": "  787 * 269 - -385 = ?", "answer": "212088", "num_terms": 3, "num_digits": 3}
+{"id": "643", "question": "-( -349 *   -522 ) - 150 =", "answer": "-182328", "num_terms": 3, "num_digits": 3}
+{"id": "644", "question": "  797 * 214 + -390 =", "answer": "170168", "num_terms": 3, "num_digits": 3}
+{"id": "645", "question": "Solve 69 - 6 * -15 * 72 * -93     - -74", "answer": "-602497", "num_terms": 6, "num_digits": 2}
+{"id": "646", "question": "  75052 + 68305 -     -( 62640 - 76223   ) =", "answer": "129774", "num_terms": 4, "num_digits": 5}
+{"id": "647", "question": "-(   -( 59 * -36 ) ) =", "answer": "-2124", "num_terms": 2, "num_digits": 2}
+{"id": "648", "question": "Solve 9 +   79", "answer": "88", "num_terms": 2, "num_digits": 2}
+{"id": "649", "question": "-17 - -74", "answer": "57", "num_terms": 2, "num_digits": 2}
+{"id": "650", "question": "75 -   -95 + -22", "answer": "148", "num_terms": 3, "num_digits": 2}
+{"id": "651", "question": "What is -5 * ( 6   * -3   ) - 7?", "answer": "83", "num_terms": 4, "num_digits": 1}
+{"id": "652", "question": "68144 +   -68812 = ?", "answer": "-668", "num_terms": 2, "num_digits": 5}
+{"id": "653", "question": "What is -158 * ( -167 * 668     )?", "answer": "17625848", "num_terms": 3, "num_digits": 3}
+{"id": "654", "question": "What is -( -( 267748   - 62593 ) )?", "answer": "205155", "num_terms": 2, "num_digits": 6}
+{"id": "655", "question": "-254 * -393 + 745 + -81 * -66", "answer": "105913", "num_terms": 5, "num_digits": 3}
+{"id": "656", "question": "-28711 +   27366 + 40588 + -97979 - 6862 = ?", "answer": "-65598", "num_terms": 5, "num_digits": 5}
+{"id": "657", "question": "-( 14   + -57 )", "answer": "43", "num_terms": 2, "num_digits": 2}
+{"id": "658", "question": "Solve 9622   - -5817 * -9436   + -9222", "answer": "-54888812", "num_terms": 4, "num_digits": 4}
+{"id": "659", "question": "Solve 165325 - 677444", "answer": "-512119", "num_terms": 2, "num_digits": 6}
+{"id": "660", "question": "Solve 65 * -94", "answer": "-6110", "num_terms": 2, "num_digits": 2}
+{"id": "661", "question": "Solve ( -346 - 962 ) -       -( ( 833 * -998 )   ) -   161", "answer": "-832803", "num_terms": 5, "num_digits": 3}
+{"id": "662", "question": "Solve   -713 - 301", "answer": "-1014", "num_terms": 2, "num_digits": 3}
+{"id": "663", "question": "(   756080 - 802883 + 683400 )", "answer": "636597", "num_terms": 3, "num_digits": 6}
+{"id": "664", "question": "Solve   -69 * -369", "answer": "25461", "num_terms": 2, "num_digits": 3}
+{"id": "665", "question": "  -422 * 901", "answer": "-380222", "num_terms": 2, "num_digits": 3}
+{"id": "666", "question": "  -244 - -510 + 346", "answer": "612", "num_terms": 3, "num_digits": 3}
+{"id": "667", "question": "-(   ( -169076 + 718421     )   ) - -548171 + 229706", "answer": "228532", "num_terms": 4, "num_digits": 6}
+{"id": "668", "question": "  -8 * -4   * 3 +     -4 - 3 * 6", "answer": "74", "num_terms": 6, "num_digits": 1}
+{"id": "669", "question": "What is ( 5432   *         3700 + -5903   + 8147 ) +   5624?", "answer": "20106268", "num_terms": 5, "num_digits": 4}
+{"id": "670", "question": "( -765 *   69640 ) = ?", "answer": "-53274600", "num_terms": 2, "num_digits": 5}
+{"id": "671", "question": "-9 * 5 - 9", "answer": "-54", "num_terms": 3, "num_digits": 1}
+{"id": "672", "question": "54   * 61 *   -2 =", "answer": "-6588", "num_terms": 3, "num_digits": 2}
+{"id": "673", "question": "-( -( -8648 + -995 ) * 2709 ) - 4024 - -3971 = ?", "answer": "-26122940", "num_terms": 5, "num_digits": 4}
+{"id": "674", "question": "What is 287419 - ( ( -368417 - 889606 )   + -690996 )?", "answer": "2236438", "num_terms": 4, "num_digits": 6}
+{"id": "675", "question": "770 * ( -583 + -808 ) =", "answer": "-1071070", "num_terms": 3, "num_digits": 3}
+{"id": "676", "question": "88159 -   27989 =", "answer": "60170", "num_terms": 2, "num_digits": 5}
+{"id": "677", "question": "What is -70423 + -63740 + -87152?", "answer": "-221315", "num_terms": 3, "num_digits": 5}
+{"id": "678", "question": "97326 + 10851 - 33565 + 81231 = ?", "answer": "155843", "num_terms": 4, "num_digits": 5}
+{"id": "679", "question": "  -( 152 - 465 + -767 +   -464 ) * ( -233 +   -841   ) = ?", "answer": "-1658256", "num_terms": 6, "num_digits": 3}
+{"id": "680", "question": "7 -   -7 * 1 = ?", "answer": "14", "num_terms": 3, "num_digits": 1}
+{"id": "681", "question": "What is -48335 + ( ( 27680   - 43895 ) - -76089     )?", "answer": "11539", "num_terms": 4, "num_digits": 5}
+{"id": "682", "question": "Solve -( -25999 +   -62768 + 22717 )", "answer": "66050", "num_terms": 3, "num_digits": 5}
+{"id": "683", "question": "40 - -98", "answer": "138", "num_terms": 2, "num_digits": 2}
+{"id": "684", "question": "What is -(     ( -69 * -67 * 88 - -49 ) + -97 )?", "answer": "-406776", "num_terms": 5, "num_digits": 2}
+{"id": "685", "question": "  -( -77 *     -80 -   60 * 18     ) =", "answer": "-5080", "num_terms": 4, "num_digits": 2}
+{"id": "686", "question": "What is 7 + 8   * -3 * -( -( -2 - 7 ) )?", "answer": "223", "num_terms": 5, "num_digits": 1}
+{"id": "687", "question": "Solve ( 87 + -39 )   -       68", "answer": "-20", "num_terms": 3, "num_digits": 2}
+{"id": "688", "question": "-6 * -9 - 8 = ?", "answer": "46", "num_terms": 3, "num_digits": 1}
+{"id": "689", "question": "What is 280   * 274?", "answer": "76720", "num_terms": 2, "num_digits": 3}
+{"id": "690", "question": "-2055 - -9189 * -7301 + -5507 * 4061", "answer": "-89454871", "num_terms": 5, "num_digits": 4}
+{"id": "691", "question": "-149529   - 4403 =", "answer": "-153932", "num_terms": 2, "num_digits": 6}
+{"id": "692", "question": "Solve -( 19 - -18 ) *   -65 - 60", "answer": "2345", "num_terms": 4, "num_digits": 2}
+{"id": "693", "question": "What is 893   + -744?", "answer": "149", "num_terms": 2, "num_digits": 3}
+{"id": "694", "question": "-(   54726 - -8008 ) + -70076 - 37779 - -89677   +     70784", "answer": "-10128", "num_terms": 6, "num_digits": 5}
+{"id": "695", "question": "-( -( -628 + 743 ) ) + -( -212 + -972 )   - -959", "answer": "2258", "num_terms": 5, "num_digits": 3}
+{"id": "696", "question": "-( -( 476   - 112 - -258 ) * -481 ) = ?", "answer": "-299182", "num_terms": 4, "num_digits": 3}
+{"id": "697", "question": "Solve -( ( -( ( -( -60 + 22 ) ) - -98 )   )   ) * -59 *   5 * 44", "answer": "-1765280", "num_terms": 6, "num_digits": 2}
+{"id": "698", "question": "82700 - 93542 - -62807", "answer": "51965", "num_terms": 3, "num_digits": 5}
+{"id": "699", "question": "Solve 728 + 733 + 368 - 701 - 973", "answer": "155", "num_terms": 5, "num_digits": 3}
+{"id": "700", "question": "    ( -90 * -( -69 * 65   + -17 ) ) =", "answer": "-405180", "num_terms": 4, "num_digits": 2}
+{"id": "701", "question": "7   - -2 * -5       + -6   * 8 + 3", "answer": "-48", "num_terms": 6, "num_digits": 1}
+{"id": "702", "question": "-34 - -54 + -66 * 91 = ?", "answer": "-5986", "num_terms": 4, "num_digits": 2}
+{"id": "703", "question": "  ( 67 + -30 ) = ?", "answer": "37", "num_terms": 2, "num_digits": 2}
+{"id": "704", "question": "-6705 * -9904 + -2298   * 1851", "answer": "62152722", "num_terms": 4, "num_digits": 4}
+{"id": "705", "question": "    ( 67 * -( 20 * 66 ) - 24 ) + -89 = ?", "answer": "-88553", "num_terms": 5, "num_digits": 2}
+{"id": "706", "question": "18 + -79", "answer": "-61", "num_terms": 2, "num_digits": 2}
+{"id": "707", "question": "Solve -468 - -139 * -32 + 264   - -295 -   -202", "answer": "-4155", "num_terms": 6, "num_digits": 3}
+{"id": "708", "question": "-5593   * ( -( -3201 - -6774 ) ) + -612 =", "answer": "19983177", "num_terms": 4, "num_digits": 4}
+{"id": "709", "question": "What is ( -7653 - -6829 ) *   -6648 - -3919 - -6307?", "answer": "5488178", "num_terms": 5, "num_digits": 4}
+{"id": "710", "question": "-( -99 + 39 )", "answer": "60", "num_terms": 2, "num_digits": 2}
+{"id": "711", "question": "6139   + 3317 =", "answer": "9456", "num_terms": 2, "num_digits": 4}
+{"id": "712", "question": "-( 55 *   -62   ) =", "answer": "3410", "num_terms": 2, "num_digits": 2}
+{"id": "713", "question": "6 * 3 * 1 = ?", "answer": "18", "num_terms": 3, "num_digits": 1}
+{"id": "714", "question": "Solve -359047 + 355472", "answer": "-3575", "num_terms": 2, "num_digits": 6}
+{"id": "715", "question": "Solve 6 - -3   * 8 * -3", "answer": "-66", "num_terms": 4, "num_digits": 1}
+{"id": "716", "question": "What is -7686 + 431   - -1245?", "answer": "-6010", "num_terms": 3, "num_digits": 4}
+{"id": "717", "question": "-( -4498 * 1370 + -2407   * 2574 +   8635 ) = ?", "answer": "12349243", "num_terms": 5, "num_digits": 4}
+{"id": "718", "question": "-( -1147 - -3394 ) =", "answer": "-2247", "num_terms": 2, "num_digits": 4}
+{"id": "719", "question": "924 * 254 - 499 + 40   -   590 = ?", "answer": "233647", "num_terms": 5, "num_digits": 3}
+{"id": "720", "question": "What is -( ( -(   -45073 - 57533   ) + 6131 ) ) - -32205?", "answer": "-76532", "num_terms": 4, "num_digits": 5}
+{"id": "721", "question": "Solve 1099 + 7788 * 6554 - -6856 - -414", "answer": "51050921", "num_terms": 5, "num_digits": 4}
+{"id": "722", "question": "809 - (   ( -7 - -906 ) + 846 ) + 703 * 100 = ?", "answer": "69364", "num_terms": 6, "num_digits": 3}
+{"id": "723", "question": "Solve   -( 6   - 2 ) * 6", "answer": "-24", "num_terms": 3, "num_digits": 1}
+{"id": "724", "question": "What is -( -7642 * -5067 +   2150 - -7090 )?", "answer": "-38731254", "num_terms": 4, "num_digits": 4}
+{"id": "725", "question": "Solve 97 * 4587 -     -3455 - -7107   + 5440", "answer": "460941", "num_terms": 5, "num_digits": 4}
+{"id": "726", "question": "-32 - -37 * -14 =", "answer": "-550", "num_terms": 3, "num_digits": 2}
+{"id": "727", "question": "-9558 + 8699 *   -7421 + -8036 * 82", "answer": "-65223789", "num_terms": 5, "num_digits": 4}
+{"id": "728", "question": "What is 79005 - 96314?", "answer": "-17309", "num_terms": 2, "num_digits": 5}
+{"id": "729", "question": "-129 + 46", "answer": "-83", "num_terms": 2, "num_digits": 3}
+{"id": "730", "question": "  -59219 + -33578 + -7055 =", "answer": "-99852", "num_terms": 3, "num_digits": 5}
+{"id": "731", "question": "(   ( -20715 + -99301 + 58783 ) )", "answer": "-61233", "num_terms": 3, "num_digits": 5}
+{"id": "732", "question": "Solve   -( 818366 - 4675 - -799696   + -810894 + 414144 + -981833 )", "answer": "-234804", "num_terms": 6, "num_digits": 6}
+{"id": "733", "question": "-4173 + 7631 = ?", "answer": "3458", "num_terms": 2, "num_digits": 4}
+{"id": "734", "question": "-920   +   656", "answer": "-264", "num_terms": 2, "num_digits": 3}
+{"id": "735", "question": "Solve -93994 - 82131", "answer": "-176125", "num_terms": 2, "num_digits": 5}
+{"id": "736", "question": "7   * -4 =", "answer": "-28", "num_terms": 2, "num_digits": 1}
+{"id": "737", "question": "Solve -( -3405 + -5223   )   + 5182 - 6166", "answer": "7644", "num_terms": 4, "num_digits": 4}
+{"id": "738", "question": "-142 - ( -( 187 + -473 )   ) = ?", "answer": "-428", "num_terms": 3, "num_digits": 3}
+{"id": "739", "question": "( ( -( -81 + 69 ) ) ) +   -( 52 + -74 ) * 43 =", "answer": "958", "num_terms": 5, "num_digits": 2}
+{"id": "740", "question": "Solve ( ( -( 13   + 44 + 51 - 89 ) - -44 ) * 45 )", "answer": "1125", "num_terms": 6, "num_digits": 2}
+{"id": "741", "question": "What is   -( 95 + -60 + -46 )?", "answer": "11", "num_terms": 3, "num_digits": 2}
+{"id": "742", "question": "Solve 60121   - 44616   + 25733 - 92432 - 50692", "answer": "-101886", "num_terms": 5, "num_digits": 5}
+{"id": "743", "question": "2 * -8", "answer": "-16", "num_terms": 2, "num_digits": 1}
+{"id": "744", "question": "Solve -( -638132 - -735228 )", "answer": "-97096", "num_terms": 2, "num_digits": 6}
+{"id": "745", "question": "-8400 * 7037 - -8384 =", "answer": "-59102416", "num_terms": 3, "num_digits": 4}
+{"id": "746", "question": "What is 718 - 783 + -101?", "answer": "-166", "num_terms": 3, "num_digits": 3}
+{"id": "747", "question": "Solve -146 + -293", "answer": "-439", "num_terms": 2, "num_digits": 3}
+{"id": "748", "question": "-( ( -8424 * -3242 ) -   8789 ) + 9638 * 7391 =", "answer": "43932639", "num_terms": 5, "num_digits": 4}
+{"id": "749", "question": "73 - -18 * -64 + -59 - -53 - -44", "answer": "-1041", "num_terms": 6, "num_digits": 2}
+{"id": "750", "question": "Solve 50 - 97 *   -86", "answer": "8392", "num_terms": 3, "num_digits": 2}
+{"id": "751", "question": "( 292 +   -5262 ) = ?", "answer": "-4970", "num_terms": 2, "num_digits": 4}
+{"id": "752", "question": "Solve -7 - ( -6 - 3 -   9 ) + 8", "answer": "19", "num_terms": 5, "num_digits": 1}
+{"id": "753", "question": "-( 680 + 948 ) * 66 =", "answer": "-107448", "num_terms": 3, "num_digits": 3}
+{"id": "754", "question": "-5 * -( -7 - 1 ) + -6 * 6 * 1 = ?", "answer": "-76", "num_terms": 6, "num_digits": 1}
+{"id": "755", "question": "8 * -7", "answer": "-56", "num_terms": 2, "num_digits": 1}
+{"id": "756", "question": "Solve -47 * ( 85 - 32 - -74 )", "answer": "-5969", "num_terms": 4, "num_digits": 2}
+{"id": "757", "question": "What is -17 - -75 + 14?", "answer": "72", "num_terms": 3, "num_digits": 2}
+{"id": "758", "question": "What is 8777 + 3822   *   5833 - -6447?", "answer": "22308950", "num_terms": 4, "num_digits": 4}
+{"id": "759", "question": "-(   ( 9295 *   3150 ) )   + -2440", "answer": "-29281690", "num_terms": 3, "num_digits": 4}
+{"id": "760", "question": "8099 + 2248 * 8805 +   -3845 - 7853 + 8992 =", "answer": "19799033", "num_terms": 6, "num_digits": 4}
+{"id": "761", "question": "  4 * -9 * ( ( -3 - 7 )   - -7 )", "answer": "108", "num_terms": 5, "num_digits": 1}
+{"id": "762", "question": "What is 6148 - 5924 * -3700 + 4808 + 8781 - -5754?", "answer": "21944291", "num_terms": 6, "num_digits": 4}
+{"id": "763", "question": "158 - -689 + -206 * 181 + 39 = ?", "answer": "-36400", "num_terms": 5, "num_digits": 3}
+{"id": "764", "question": "Solve 9 * -4 * 4 + -3 *   4", "answer": "-156", "num_terms": 5, "num_digits": 1}
+{"id": "765", "question": "6286 - 9309 + -7201 + 4346 + 1718 + -5739 =", "answer": "-9899", "num_terms": 6, "num_digits": 4}
+{"id": "766", "question": "58   * -35", "answer": "-2030", "num_terms": 2, "num_digits": 2}
+{"id": "767", "question": "-17 + -22 + -6 -   23 =", "answer": "-68", "num_terms": 4, "num_digits": 2}
+{"id": "768", "question": "Solve -80 - -91 + -( 52 * 39   - -59 )     * -48", "answer": "100187", "num_terms": 6, "num_digits": 2}
+{"id": "769", "question": "90 + -74 -   -56 - 75 * -35 =", "answer": "2697", "num_terms": 5, "num_digits": 2}
+{"id": "770", "question": "        -( -252 +   480   + 159 - 17 * 371 ) + 265", "answer": "6185", "num_terms": 6, "num_digits": 3}
+{"id": "771", "question": "-( 12554 + 57691 + -94915 ) - 20453 =", "answer": "4217", "num_terms": 4, "num_digits": 5}
+{"id": "772", "question": "-( -82 + -23 * 48 ) - 66 - 82 =", "answer": "1038", "num_terms": 5, "num_digits": 2}
+{"id": "773", "question": "(   -( -67   - -( 6 * -86 ) ) ) * 84 - -74 =", "answer": "49046", "num_terms": 5, "num_digits": 2}
+{"id": "774", "question": "What is   -(   -21 + -59 ) * -( -( -( -9 + -56 ) ) ) + (   -39 - -16 )?", "answer": "5177", "num_terms": 6, "num_digits": 2}
+{"id": "775", "question": "( -6 - 47 + 60 + -21 + ( 90 * 77 ) ) =", "answer": "6916", "num_terms": 6, "num_digits": 2}
+{"id": "776", "question": "9 - -54", "answer": "63", "num_terms": 2, "num_digits": 2}
+{"id": "777", "question": "    20229 + -85591 + -39667 - -15013 + -34847   + -14369 = ?", "answer": "-139232", "num_terms": 6, "num_digits": 5}
+{"id": "778", "question": "9456 *   -4879 - 2199 + 511 = ?", "answer": "-46137512", "num_terms": 4, "num_digits": 4}
+{"id": "779", "question": "Solve 494 * 252", "answer": "124488", "num_terms": 2, "num_digits": 3}
+{"id": "780", "question": "What is ( 303 * 8428 )?", "answer": "2553684", "num_terms": 2, "num_digits": 4}
+{"id": "781", "question": "Solve 405 + -950", "answer": "-545", "num_terms": 2, "num_digits": 3}
+{"id": "782", "question": "Solve -( -639 * -929   + -( 688   +   379 ) ) * -83", "answer": "49182812", "num_terms": 5, "num_digits": 3}
+{"id": "783", "question": "4 - 2 * 2     - -3 - -7 =", "answer": "10", "num_terms": 5, "num_digits": 1}
+{"id": "784", "question": "What is -2071 +   -3444 +   2404?", "answer": "-3111", "num_terms": 3, "num_digits": 4}
+{"id": "785", "question": "What is ( 26 * 46 *   65 )   - -30?", "answer": "77770", "num_terms": 4, "num_digits": 2}
+{"id": "786", "question": "What is -5 +   -5?", "answer": "-10", "num_terms": 2, "num_digits": 1}
+{"id": "787", "question": "Solve 2 * 9 * -1 +   7 + -7", "answer": "-18", "num_terms": 5, "num_digits": 1}
+{"id": "788", "question": "( 2475 * -15338 )", "answer": "-37961550", "num_terms": 2, "num_digits": 5}
+{"id": "789", "question": "Solve (   -81 + 19 )   + -80", "answer": "-142", "num_terms": 3, "num_digits": 2}
+{"id": "790", "question": "238   + -986", "answer": "-748", "num_terms": 2, "num_digits": 3}
+{"id": "791", "question": "Solve 21 * -31 + 86", "answer": "-565", "num_terms": 3, "num_digits": 2}
+{"id": "792", "question": "Solve ( -(   -6 + 1 + -8 ) )", "answer": "13", "num_terms": 3, "num_digits": 1}
+{"id": "793", "question": "-( 70297 + 6244 +   -85960   ) - -81173 - 27478 + -17896", "answer": "45218", "num_terms": 6, "num_digits": 5}
+{"id": "794", "question": "What is -7 - 1 * 5?", "answer": "-12", "num_terms": 3, "num_digits": 1}
+{"id": "795", "question": "-776   -   590 * 677 + -262 = ?", "answer": "-400468", "num_terms": 4, "num_digits": 3}
+{"id": "796", "question": "-( ( -46991 + 600859 ) ) - -427380 = ?", "answer": "-126488", "num_terms": 3, "num_digits": 6}
+{"id": "797", "question": "84 + -93 - 79   * 43 * -51   - 1 =", "answer": "173237", "num_terms": 6, "num_digits": 2}
+{"id": "798", "question": "Solve -6 * -7", "answer": "42", "num_terms": 2, "num_digits": 1}
+{"id": "799", "question": "Solve   -35 *   60 * 32 + -64 + -40", "answer": "-67304", "num_terms": 5, "num_digits": 2}
+{"id": "800", "question": "-2854 + -7989 - -5908 - 5277     * -1971 =", "answer": "10396032", "num_terms": 5, "num_digits": 4}
+{"id": "801", "question": "  -7325 * -581 =", "answer": "4255825", "num_terms": 2, "num_digits": 4}
+{"id": "802", "question": "6 - 77 =", "answer": "-71", "num_terms": 2, "num_digits": 2}
+{"id": "803", "question": "What is -132141 - 754480 + -691001 + 495306?", "answer": "-1082316", "num_terms": 4, "num_digits": 6}
+{"id": "804", "question": "-2 - 9 - -( -4 - 4 - 0 )", "answer": "-19", "num_terms": 5, "num_digits": 1}
+{"id": "805", "question": "  -34 + 55 * -17 * 23 =", "answer": "-21539", "num_terms": 4, "num_digits": 2}
+{"id": "806", "question": "64700   - 34029 -   -55099 =", "answer": "85770", "num_terms": 3, "num_digits": 5}
+{"id": "807", "question": "( -33 + -868 * 731 ) +   -37 - 700", "answer": "-635278", "num_terms": 5, "num_digits": 3}
+{"id": "808", "question": "(   -( ( -3 +   -1   -   -1 - -9       ) )   ) - 4 - 9 =", "answer": "-19", "num_terms": 6, "num_digits": 1}
+{"id": "809", "question": "Solve 451 -   -672", "answer": "1123", "num_terms": 2, "num_digits": 3}
+{"id": "810", "question": "-66 * 303", "answer": "-19998", "num_terms": 2, "num_digits": 3}
+{"id": "811", "question": "  ( -( 9   * 9 ) * 5 ) = ?", "answer": "-405", "num_terms": 3, "num_digits": 1}
+{"id": "812", "question": "Solve 973 + -74 - 191 + -722", "answer": "-14", "num_terms": 4, "num_digits": 3}
+{"id": "813", "question": "( -(   2400 - -2853   ) ) - 6018 *   -8139 =", "answer": "48975249", "num_terms": 4, "num_digits": 4}
+{"id": "814", "question": "Solve -512 - 423 * -756 -   277 - -680", "answer": "319679", "num_terms": 5, "num_digits": 3}
+{"id": "815", "question": "8 * 0 +   -2 * -5 - -3 =", "answer": "13", "num_terms": 5, "num_digits": 1}
+{"id": "816", "question": "-( 2531 + 8063 )", "answer": "-10594", "num_terms": 2, "num_digits": 4}
+{"id": "817", "question": "    -( -99 - -42 + 23 + -59 + 7 ) + 44 =", "answer": "130", "num_terms": 6, "num_digits": 2}
+{"id": "818", "question": "Solve -5061 + -7406", "answer": "-12467", "num_terms": 2, "num_digits": 4}
+{"id": "819", "question": "-141   - 31", "answer": "-172", "num_terms": 2, "num_digits": 3}
+{"id": "820", "question": "-( -1576 - -4203   -   5108 + -( 7575 - -9538 ) -   9858   )", "answer": "29452", "num_terms": 6, "num_digits": 4}
+{"id": "821", "question": "-103 +   -300 + 57 - -931 - 493 = ?", "answer": "92", "num_terms": 5, "num_digits": 3}
+{"id": "822", "question": "( -55 - 43   )", "answer": "-98", "num_terms": 2, "num_digits": 2}
+{"id": "823", "question": "2027 + 5714 - -8203 - -653 + -661", "answer": "15936", "num_terms": 5, "num_digits": 4}
+{"id": "824", "question": "-812     + -895 =", "answer": "-1707", "num_terms": 2, "num_digits": 3}
+{"id": "825", "question": "-695 - 158 =", "answer": "-853", "num_terms": 2, "num_digits": 3}
+{"id": "826", "question": "What is -79 + -( -( 18 * 78   ) ) * ( 54 -   -( ( -11 + 70 ) ) )?", "answer": "158573", "num_terms": 6, "num_digits": 2}
+{"id": "827", "question": "-44572   - -55195 = ?", "answer": "10623", "num_terms": 2, "num_digits": 5}
+{"id": "828", "question": "-32252 - -36171", "answer": "3919", "num_terms": 2, "num_digits": 5}
+{"id": "829", "question": "Solve -8 * -7", "answer": "56", "num_terms": 2, "num_digits": 1}
+{"id": "830", "question": "Solve -2 -   -6 - 8 - -( -1 - 5 )", "answer": "-10", "num_terms": 5, "num_digits": 1}
+{"id": "831", "question": "Solve -473262   - 81989", "answer": "-555251", "num_terms": 2, "num_digits": 6}
+{"id": "832", "question": "What is   ( 887   + -262 - 136 -   445 )?", "answer": "44", "num_terms": 4, "num_digits": 3}
+{"id": "833", "question": "16 * -38 =", "answer": "-608", "num_terms": 2, "num_digits": 2}
+{"id": "834", "question": "-( 39 * 70   - -52 - -63 )", "answer": "-2845", "num_terms": 4, "num_digits": 2}
+{"id": "835", "question": "7595 + -1285 = ?", "answer": "6310", "num_terms": 2, "num_digits": 4}
+{"id": "836", "question": "( 16 -     65 * 97   ) + -34 -   -13 = ?", "answer": "-6310", "num_terms": 5, "num_digits": 2}
+{"id": "837", "question": "-305701 - -391084 =", "answer": "85383", "num_terms": 2, "num_digits": 6}
+{"id": "838", "question": "Solve ( 3618 - -( ( 5081 + 7290 ) - 2456 )   ) * -267 - 4131", "answer": "-3617442", "num_terms": 6, "num_digits": 4}
+{"id": "839", "question": "168 - -246 + 825 - -336 * -508", "answer": "-169449", "num_terms": 5, "num_digits": 3}
+{"id": "840", "question": "-58 * -19 + 90 *   -6 + -84 -   99", "answer": "379", "num_terms": 6, "num_digits": 2}
+{"id": "841", "question": "-1412 - -3365   + 6807 =", "answer": "8760", "num_terms": 3, "num_digits": 4}
+{"id": "842", "question": "647888 + ( 222115   +   -510206   ) =", "answer": "359797", "num_terms": 3, "num_digits": 6}
+{"id": "843", "question": "  (   -749   - -2244 + 647 ) - -9732 =", "answer": "11874", "num_terms": 4, "num_digits": 4}
+{"id": "844", "question": "-(       9055   + -51335   -   -23885 )", "answer": "18395", "num_terms": 3, "num_digits": 5}
+{"id": "845", "question": "  ( -( 8048   - -5506 + -50649 ) ) =", "answer": "37095", "num_terms": 3, "num_digits": 5}
+{"id": "846", "question": "  -2348 - 6026", "answer": "-8374", "num_terms": 2, "num_digits": 4}
+{"id": "847", "question": "9 - -11   * 56 -     4 *     2", "answer": "617", "num_terms": 5, "num_digits": 2}
+{"id": "848", "question": "Solve 173217 - -476451 + -374535 + 675796", "answer": "950929", "num_terms": 4, "num_digits": 6}
+{"id": "849", "question": "-2   + 5   - -( -6 - 2 )   *   -9", "answer": "75", "num_terms": 5, "num_digits": 1}
+{"id": "850", "question": "( -( 48224 - -440233 ) ) + -391683", "answer": "-880140", "num_terms": 3, "num_digits": 6}
+{"id": "851", "question": "Solve -358202 - 216261", "answer": "-574463", "num_terms": 2, "num_digits": 6}
+{"id": "852", "question": "  -( 42   + 9 )   - 84 = ?", "answer": "-135", "num_terms": 3, "num_digits": 2}
+{"id": "853", "question": "Solve -2155 + -( -764 + -549 + -1964 ) - -5092", "answer": "6214", "num_terms": 5, "num_digits": 4}
+{"id": "854", "question": "What is -898754 + 856526?", "answer": "-42228", "num_terms": 2, "num_digits": 6}
+{"id": "855", "question": "Solve   -( -(     -85 - 44 ) ) * 62", "answer": "-7998", "num_terms": 3, "num_digits": 2}
+{"id": "856", "question": "What is 3431 - -(     -6447 *   -9545 ) + -9684?", "answer": "61530362", "num_terms": 4, "num_digits": 4}
+{"id": "857", "question": "Solve -7 - 7   - -5 * -5", "answer": "-39", "num_terms": 4, "num_digits": 1}
+{"id": "858", "question": "  -2820 - -3897 - -6657", "answer": "7734", "num_terms": 3, "num_digits": 4}
+{"id": "859", "question": "-45574 - -91079 =", "answer": "45505", "num_terms": 2, "num_digits": 5}
+{"id": "860", "question": "Solve 61 * 32   + 37", "answer": "1989", "num_terms": 3, "num_digits": 2}
+{"id": "861", "question": "-793 * 73", "answer": "-57889", "num_terms": 2, "num_digits": 3}
+{"id": "862", "question": "-( 1684 - -89 * -5278 + 2048 - 5191 ) = ?", "answer": "471201", "num_terms": 5, "num_digits": 4}
+{"id": "863", "question": "Solve ( 47   + -43 * 17 ) * 74 * 33 +     74", "answer": "-1670254", "num_terms": 6, "num_digits": 2}
+{"id": "864", "question": "658 - 8547 -   4476 - 8769 * -2533 = ?", "answer": "22199512", "num_terms": 5, "num_digits": 4}
+{"id": "865", "question": "628 - -580 * 443 = ?", "answer": "257568", "num_terms": 3, "num_digits": 3}
+{"id": "866", "question": "( -75 * -68 + 55 + -22 * 2 ) * 92 = ?", "answer": "470212", "num_terms": 6, "num_digits": 2}
+{"id": "867", "question": "Solve -( 9644 + -6830 )", "answer": "-2814", "num_terms": 2, "num_digits": 4}
+{"id": "868", "question": "Solve -( -( 8763 +   871 ) ) - -7120 * -3728", "answer": "-26533726", "num_terms": 4, "num_digits": 4}
+{"id": "869", "question": "What is 7 * -3 - 0 - 4 + 9?", "answer": "-16", "num_terms": 5, "num_digits": 1}
+{"id": "870", "question": "-70 - 94 = ?", "answer": "-164", "num_terms": 2, "num_digits": 2}
+{"id": "871", "question": "Solve   ( -72231 + -51671 ) - 22080", "answer": "-145982", "num_terms": 3, "num_digits": 5}
+{"id": "872", "question": "What is 8209 - 2628?", "answer": "5581", "num_terms": 2, "num_digits": 4}
+{"id": "873", "question": "Solve   -4 -       -( 3 * -7 ) - -7 +   -6", "answer": "-24", "num_terms": 5, "num_digits": 1}
+{"id": "874", "question": "What is 793 - -938 - -976 * -( 696 +   418     -   -462 )?", "answer": "-1536445", "num_terms": 6, "num_digits": 3}
+{"id": "875", "question": "What is -( ( -(   -75 - -26 ) - 35   )   ) *   -24 *   83?", "answer": "27888", "num_terms": 5, "num_digits": 2}
+{"id": "876", "question": "572   + 473 + -239 =", "answer": "806", "num_terms": 3, "num_digits": 3}
+{"id": "877", "question": "What is (   -62 * -30   - 91 )?", "answer": "1769", "num_terms": 3, "num_digits": 2}
+{"id": "878", "question": "-( 75 * (         77 - 94 ) ) + -70 - -41 + 26 = ?", "answer": "1272", "num_terms": 6, "num_digits": 2}
+{"id": "879", "question": "What is ( -(     71   + -85 * -19 ) + 76   +   43 ) - -73?", "answer": "-1494", "num_terms": 6, "num_digits": 2}
+{"id": "880", "question": "Solve 908 + -562 + 219 * 742", "answer": "162844", "num_terms": 4, "num_digits": 3}
+{"id": "881", "question": "58 - -92 + -93 + 92 + 63", "answer": "212", "num_terms": 5, "num_digits": 2}
+{"id": "882", "question": "Solve -89263 - -96387 - -45804", "answer": "52928", "num_terms": 3, "num_digits": 5}
+{"id": "883", "question": "5068 - 6266 - -9791 = ?", "answer": "8593", "num_terms": 3, "num_digits": 4}
+{"id": "884", "question": "5 - 8 + -6 + -6 * 7 =", "answer": "-51", "num_terms": 5, "num_digits": 1}
+{"id": "885", "question": "Solve -1434   +   -6121 + 2741 * 5326", "answer": "14591011", "num_terms": 4, "num_digits": 4}
+{"id": "886", "question": "  ( -3163 - -7073 -   -1583 ) * 9164 - 8200", "answer": "50329652", "num_terms": 5, "num_digits": 4}
+{"id": "887", "question": "What is ( ( -( ( -8 * -6   ) ) + -3 ) ) - 4   - -4 + 7?", "answer": "-44", "num_terms": 6, "num_digits": 1}
+{"id": "888", "question": "What is   -( 51 - 5 ) * -( -( 94 * ( -( -( -( 6 - 28 ) ) ) ) ) )?", "answer": "-95128", "num_terms": 5, "num_digits": 2}
+{"id": "889", "question": "Solve 469 * -481 + 15 + 230", "answer": "-225344", "num_terms": 4, "num_digits": 3}
+{"id": "890", "question": "-514 - 776 + 583 - -232", "answer": "-475", "num_terms": 4, "num_digits": 3}
+{"id": "891", "question": "7199 + -933 +     5556 =", "answer": "11822", "num_terms": 3, "num_digits": 4}
+{"id": "892", "question": "Solve     -( 756 +   851   - 684 * -458 ) +   218", "answer": "-314661", "num_terms": 5, "num_digits": 3}
+{"id": "893", "question": "-75 + 46 + -67 = ?", "answer": "-96", "num_terms": 3, "num_digits": 2}
+{"id": "894", "question": "Solve 906787 + -137596", "answer": "769191", "num_terms": 2, "num_digits": 6}
+{"id": "895", "question": "Solve     -8529     * 1907", "answer": "-16264803", "num_terms": 2, "num_digits": 4}
+{"id": "896", "question": "( -2528 - 4184 - -669 ) * -462 =", "answer": "2791866", "num_terms": 4, "num_digits": 4}
+{"id": "897", "question": "( (   -( 129 * 521   ) ) ) * -950 + 991 * -55 =", "answer": "63794045", "num_terms": 5, "num_digits": 3}
+{"id": "898", "question": "Solve -35542   - -7561", "answer": "-27981", "num_terms": 2, "num_digits": 5}
+{"id": "899", "question": "-(   399 - 894   ) = ?", "answer": "495", "num_terms": 2, "num_digits": 3}
+{"id": "900", "question": "    -7 * 8 =", "answer": "-56", "num_terms": 2, "num_digits": 1}
+{"id": "901", "question": "602 * 161 = ?", "answer": "96922", "num_terms": 2, "num_digits": 3}
+{"id": "902", "question": "-( 6530 -   1874 ) - 3724", "answer": "-8380", "num_terms": 3, "num_digits": 4}
+{"id": "903", "question": "What is -( -456 * 732 + -106 - -728 +   615 ) - -759?", "answer": "333314", "num_terms": 6, "num_digits": 3}
+{"id": "904", "question": "  -586138 + 975337 - 989014", "answer": "-599815", "num_terms": 3, "num_digits": 6}
+{"id": "905", "question": "What is -507 -   -276 - 275 - 892?", "answer": "-1398", "num_terms": 4, "num_digits": 3}
+{"id": "906", "question": "Solve 1670   + -119 * 9023 + -9017 * 3677", "answer": "-34227576", "num_terms": 5, "num_digits": 4}
+{"id": "907", "question": "What is -( -40 - 32 *   -76 ) + 97 - 12?", "answer": "-2307", "num_terms": 5, "num_digits": 2}
+{"id": "908", "question": "-(   75 * -22 - 57 * -56   ) - 35 =", "answer": "-1577", "num_terms": 5, "num_digits": 2}
+{"id": "909", "question": "Solve ( -5682 -   5696 * 3906 - (   (   2047 -   -1632 ) )   ) -   -3679", "answer": "-22254258", "num_terms": 6, "num_digits": 4}
+{"id": "910", "question": "Solve   -1   + -4 * ( -4 - -1   )", "answer": "11", "num_terms": 4, "num_digits": 1}
+{"id": "911", "question": "71525 - 52143", "answer": "19382", "num_terms": 2, "num_digits": 5}
+{"id": "912", "question": "What is -53 - 58 * 10 + -71?", "answer": "-704", "num_terms": 4, "num_digits": 2}
+{"id": "913", "question": "-915802 - -838916   + 248516 +   -771966 - -397067 =", "answer": "-203269", "num_terms": 5, "num_digits": 6}
+{"id": "914", "question": "-10 -   -88 = ?", "answer": "78", "num_terms": 2, "num_digits": 2}
+{"id": "915", "question": "What is 9713 + -13031 - -60733   -     -63602?", "answer": "121017", "num_terms": 4, "num_digits": 5}
+{"id": "916", "question": "3968 * 460 - -7673 + 7123 + 9623 + -4094 = ?", "answer": "1845605", "num_terms": 6, "num_digits": 4}
+{"id": "917", "question": "What is -8162     -   9061?", "answer": "-17223", "num_terms": 2, "num_digits": 4}
+{"id": "918", "question": "-( -9195   +   -8868 - -7744 ) * 584 =", "answer": "6026296", "num_terms": 4, "num_digits": 4}
+{"id": "919", "question": "( 435 + -994 ) =", "answer": "-559", "num_terms": 2, "num_digits": 3}
+{"id": "920", "question": "Solve -5192 + -1167 - -7985 + -3972 - -4441", "answer": "2095", "num_terms": 5, "num_digits": 4}
+{"id": "921", "question": "4878 - -8793 -   9802 + 6174 = ?", "answer": "10043", "num_terms": 4, "num_digits": 4}
+{"id": "922", "question": "-( ( 3 - -9 )   * (   -( -(     1 * 2 ) )   ) )     - 6 - -9", "answer": "-21", "num_terms": 6, "num_digits": 1}
+{"id": "923", "question": "Solve 236413 - 165487   + 370868 - -897326 + 829466 +   -714925", "answer": "1453661", "num_terms": 6, "num_digits": 6}
+{"id": "924", "question": "-( -73 * 68 * 54 - 12   ) + 16 =", "answer": "268084", "num_terms": 5, "num_digits": 2}
+{"id": "925", "question": "Solve -( -( 1525       + 6253 ) ) - 3908 - 7202", "answer": "-3332", "num_terms": 4, "num_digits": 4}
+{"id": "926", "question": "( 46 -   -46 ) =", "answer": "92", "num_terms": 2, "num_digits": 2}
+{"id": "927", "question": "What is -( -517 -   727 )?", "answer": "1244", "num_terms": 2, "num_digits": 3}
+{"id": "928", "question": "What is -6273   + 9363 *   9309 + -484?", "answer": "87153410", "num_terms": 4, "num_digits": 4}
+{"id": "929", "question": "59 - 88 + -( -( 57 - -48 ) ) * 5", "answer": "496", "num_terms": 5, "num_digits": 2}
+{"id": "930", "question": "Solve -967197 - 799582", "answer": "-1766779", "num_terms": 2, "num_digits": 6}
+{"id": "931", "question": "( -781   * 35 ) * 252 = ?", "answer": "-6888420", "num_terms": 3, "num_digits": 3}
+{"id": "932", "question": "-( -73590     + 87863 ) - -50545 =", "answer": "36272", "num_terms": 3, "num_digits": 5}
+{"id": "933", "question": "-666 + 868 +   970 + -300", "answer": "872", "num_terms": 4, "num_digits": 3}
+{"id": "934", "question": "What is -1 -   -84 *   -12   - -(   7 + 47 )?", "answer": "-955", "num_terms": 5, "num_digits": 2}
+{"id": "935", "question": "Solve 2550 * 9903 - -7185 *   1003", "answer": "32459205", "num_terms": 4, "num_digits": 4}
+{"id": "936", "question": "-( -100 *   366 ) = ?", "answer": "36600", "num_terms": 2, "num_digits": 3}
+{"id": "937", "question": "50 + 65 * 67   - 47 * ( -78 +   32 ) =", "answer": "6567", "num_terms": 6, "num_digits": 2}
+{"id": "938", "question": "What is   ( 63642 - 42544 )?", "answer": "21098", "num_terms": 2, "num_digits": 5}
+{"id": "939", "question": "-64 -   94 - -38 =", "answer": "-120", "num_terms": 3, "num_digits": 2}
+{"id": "940", "question": "What is -( (   ( -29 + -9 ) ) - -79   *   49 ) + -79 * 75?", "answer": "-9758", "num_terms": 6, "num_digits": 2}
+{"id": "941", "question": "  -147   * 963   - 575 = ?", "answer": "-142136", "num_terms": 3, "num_digits": 3}
+{"id": "942", "question": "-240   * -318 - -598   + 521", "answer": "77439", "num_terms": 4, "num_digits": 3}
+{"id": "943", "question": "-10182 + 76299 =", "answer": "66117", "num_terms": 2, "num_digits": 5}
+{"id": "944", "question": "748 -   504 + -484 + 7 + 18", "answer": "-215", "num_terms": 5, "num_digits": 3}
+{"id": "945", "question": "-( -( -855 +     -( 755 -   826 ) ) + -820 )", "answer": "36", "num_terms": 4, "num_digits": 3}
+{"id": "946", "question": "33545 + 84808 -   43430 = ?", "answer": "74923", "num_terms": 3, "num_digits": 5}
+{"id": "947", "question": "Solve   -817036 - -904493", "answer": "87457", "num_terms": 2, "num_digits": 6}
+{"id": "948", "question": "      -(     ( -( 74258 + -26572 ) )   + (   -19577 - -72612 ) ) + -5307", "answer": "-10656", "num_terms": 5, "num_digits": 5}
+{"id": "949", "question": "Solve 203 - 27 - 904 *   322", "answer": "-290912", "num_terms": 4, "num_digits": 3}
+{"id": "950", "question": "What is -5403 + ( 8315 * -854 +   -8192 * 1766 )?", "answer": "-21573485", "num_terms": 5, "num_digits": 4}
+{"id": "951", "question": "    -( 425 - -37 )   + 650", "answer": "188", "num_terms": 3, "num_digits": 3}
+{"id": "952", "question": "-3 * 9 * -( -( -45 * 99 + -33 ) ) = ?", "answer": "121176", "num_terms": 5, "num_digits": 2}
+{"id": "953", "question": "  992     * -717     - -812 * 376 +     -747 =", "answer": "-406699", "num_terms": 5, "num_digits": 3}
+{"id": "954", "question": "356289 - 644536 = ?", "answer": "-288247", "num_terms": 2, "num_digits": 6}
+{"id": "955", "question": "( 7311 + 79679 ) - -29185 = ?", "answer": "116175", "num_terms": 3, "num_digits": 5}
+{"id": "956", "question": "Solve -( -72   - 57 * 69 - -53     ) + -50 - 52", "answer": "3850", "num_terms": 6, "num_digits": 2}
+{"id": "957", "question": "Solve -24 + -8 + -28 * 24   - -26", "answer": "-678", "num_terms": 5, "num_digits": 2}
+{"id": "958", "question": "What is 12 + 90 * 18     -   -6 + -41 * -9?", "answer": "2007", "num_terms": 6, "num_digits": 2}
+{"id": "959", "question": "Solve 481977 - 437887 - 622885 + -723812", "answer": "-1302607", "num_terms": 4, "num_digits": 6}
+{"id": "960", "question": "-9 + 5 + -7 - -1 = ?", "answer": "-10", "num_terms": 4, "num_digits": 1}
+{"id": "961", "question": "Solve   1836 - -9136 - -4052", "answer": "15024", "num_terms": 3, "num_digits": 4}
+{"id": "962", "question": "-( -2 +   -5 * 6 + -1 )", "answer": "33", "num_terms": 4, "num_digits": 1}
+{"id": "963", "question": "Solve ( 21 +   -92 * -59 + 34 ) * -37 * 65", "answer": "-13186615", "num_terms": 6, "num_digits": 2}
+{"id": "964", "question": "-49 + 12", "answer": "-37", "num_terms": 2, "num_digits": 2}
+{"id": "965", "question": "-653 * -547 + -903 - 52 * 11", "answer": "355716", "num_terms": 5, "num_digits": 3}
+{"id": "966", "question": "-392 * -491 -   -155 * 387", "answer": "252457", "num_terms": 4, "num_digits": 3}
+{"id": "967", "question": "( 75 * ( ( -24 * 47 ) ) ) - 9 = ?", "answer": "-84609", "num_terms": 4, "num_digits": 2}
+{"id": "968", "question": "-845 + -888 - 323 - -62   * -121 -   33 = ?", "answer": "-9591", "num_terms": 6, "num_digits": 3}
+{"id": "969", "question": "What is -93   * 30 * -10?", "answer": "27900", "num_terms": 3, "num_digits": 2}
+{"id": "970", "question": "  ( -5 * 4 ) * -( -( 6   + -8 ) ) =", "answer": "40", "num_terms": 4, "num_digits": 1}
+{"id": "971", "question": "8 *     6 - -7 - -4 - 7 =", "answer": "52", "num_terms": 5, "num_digits": 1}
+{"id": "972", "question": "50   * -59 + -19", "answer": "-2969", "num_terms": 3, "num_digits": 2}
+{"id": "973", "question": "( -( -1752 -   2913 + -5880   ) +   -5423 )       * 186", "answer": "952692", "num_terms": 5, "num_digits": 4}
+{"id": "974", "question": "Solve -275 - 28     * -337 - 72 - -345 - -726", "answer": "10160", "num_terms": 6, "num_digits": 3}
+{"id": "975", "question": "What is -( 69 +   2 - 59 - -36 * 39 * 82 )?", "answer": "-115140", "num_terms": 6, "num_digits": 2}
+{"id": "976", "question": "Solve ( 944 + 213 ) + 642", "answer": "1799", "num_terms": 3, "num_digits": 3}
+{"id": "977", "question": "87 * -87 + -98 +     68 - 56 =", "answer": "-7655", "num_terms": 5, "num_digits": 2}
+{"id": "978", "question": "172 + 842 = ?", "answer": "1014", "num_terms": 2, "num_digits": 3}
+{"id": "979", "question": "Solve -6924 - 1030 - -2272 * -3048", "answer": "-6933010", "num_terms": 4, "num_digits": 4}
+{"id": "980", "question": "-518 + -357 = ?", "answer": "-875", "num_terms": 2, "num_digits": 3}
+{"id": "981", "question": "Solve ( ( -412755 - -969627 ) )", "answer": "556872", "num_terms": 2, "num_digits": 6}
+{"id": "982", "question": "-5421 - -3373 + -9211 * -9605 - 8261 + -2279", "answer": "88459067", "num_terms": 6, "num_digits": 4}
+{"id": "983", "question": "-42 -   -17 - 43 + -26   - -53", "answer": "-41", "num_terms": 5, "num_digits": 2}
+{"id": "984", "question": "-4191   + 657 =", "answer": "-3534", "num_terms": 2, "num_digits": 4}
+{"id": "985", "question": "-405 - -569 + -( ( 414   * 294 ) + 289 )", "answer": "-121841", "num_terms": 5, "num_digits": 3}
+{"id": "986", "question": "( -96 + -84 ) * -64 - 32   * 9 * 22 = ?", "answer": "5184", "num_terms": 6, "num_digits": 2}
+{"id": "987", "question": "Solve -( -315 - -588   - -752 - -359 ) - -357", "answer": "-1027", "num_terms": 5, "num_digits": 3}
+{"id": "988", "question": "609 * 888 + 445   + -83 * -685 = ?", "answer": "598092", "num_terms": 5, "num_digits": 3}
+{"id": "989", "question": "-( -732   + -7 - -856 - -705 )", "answer": "-822", "num_terms": 4, "num_digits": 3}
+{"id": "990", "question": "-5181 * -18369 =", "answer": "95169789", "num_terms": 2, "num_digits": 5}
+{"id": "991", "question": "Solve -196 - 245 - -116", "answer": "-325", "num_terms": 3, "num_digits": 3}
+{"id": "992", "question": "Solve     -8493 - -6718 - 9645 * 2660", "answer": "-25657475", "num_terms": 4, "num_digits": 4}
+{"id": "993", "question": "Solve ( -7 + -3 )", "answer": "-10", "num_terms": 2, "num_digits": 1}
+{"id": "994", "question": "-6 * 5 =", "answer": "-30", "num_terms": 2, "num_digits": 1}
+{"id": "995", "question": "What is ( 606 *   -767 ) - -359?", "answer": "-464443", "num_terms": 3, "num_digits": 3}
+{"id": "996", "question": "Solve   -52 + -34", "answer": "-86", "num_terms": 2, "num_digits": 2}
+{"id": "997", "question": "-( -4 - 8 ) =", "answer": "12", "num_terms": 2, "num_digits": 1}
+{"id": "998", "question": "What is -58 + -71 + -11 *   -25?", "answer": "146", "num_terms": 4, "num_digits": 2}
+{"id": "999", "question": "What is   -70393   - -( -( -52940   -   -12681   + -(   -95873 + -55142   ) ) )?", "answer": "-181149", "num_terms": 5, "num_digits": 5}
